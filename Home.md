@@ -1,0 +1,1 @@
+Welcome to the selenese4j-maven-plugin wiki!
