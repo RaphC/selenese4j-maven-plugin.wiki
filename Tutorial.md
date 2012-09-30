@@ -27,6 +27,55 @@ testSourceGenerationDirectoryPath : the generated path where Junit classes will 
 
 2. Add your selenium html scenario into the `scenariiRootDirectory` under a directory.
 e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-selenium-scenario.html**<br/>
+Here is a sample
+
+	    	
+<?xml version="1.0" encoding="UTF-8"?>
+    	<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+    	<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+    	<head profile="http://selenium-ide.openqa.org/profiles/test-case">
+    	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    	<title>Call Login Page</title>
+    	</head>
+    	<body>
+    	<table cellpadding="1" cellspacing="1" border="1">
+    	<thead>
+    	<tr><td rowspan="1" colspan="3">Call Login Page</td></tr>
+    	</thead>
+    	<tbody>
+    	<tr>
+    		<td>open</td>
+    		<td>login.html</td>
+    		<td></td>
+    	</tr>
+    	<tr>
+    		<td>waitForPageToLoad</td>
+    		<td>5000</td>
+    		<td></td>
+    	</tr>
+    	<tr>
+    		<td>assertTextPresent</td>
+    		<td>${messages.form.loginText}</td>
+	<td>true</td>
+    	</tr>
+    	<tr>
+    		<td>assertTitle</td>
+    		<td>${messages.page.title}</td>
+    		<td>true</td>
+    	    	</tr>
+    	    	<tr>
+    		<td>{@snippet:java String popupID =selenium.getEval("{var windowId; for(var x in selenium.browserbot.openedWindows ) {windowId=x;} }");
+    		selenium.waitForPopUp(popupID, "90000");selenium.selectWindow(popupID);selenium.windowFocus(); @snippet}
+    		</td>
+    		<td>${messages.page.title}</td>
+    		<td>true</td>
+    	</tr>
+    	
+    	</tbody></table>
+    	</body>
+    	</html>
+
+
 
 3. Add/Create a `selenese4j.properties` file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
 4. Edit file and add the following keys :
@@ -68,3 +117,5 @@ Here is an example
     	</tbody></table>
     	</body>
     	</html>
+
+6. Execute the plugin with the following command :  mvn clean test-compile<br/>
