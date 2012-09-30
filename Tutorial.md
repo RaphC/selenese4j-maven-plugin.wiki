@@ -13,7 +13,7 @@ This section describes how to set up selenese4j-maven-plugin.
 				<artifactId>selenese4j-maven-plugin</artifactId>
 				<version>1.0-SNAPSHOT</version>
 				<configuration>
-     <selenese4jConfigurationDirectory>${basedir}/src/main/resources/selenium/config</selenese4jConfigurationDirectory>
+				<selenese4jConfigurationDirectory>${basedir}/src/main/resources/selenium/config</selenese4jConfigurationDirectory>
 	<scenariiRootDirectory>${basedir}/src/main/resources/selenium/html/scenarii</scenariiRootDirectory>
 	<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
 				</configuration>
