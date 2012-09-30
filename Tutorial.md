@@ -6,7 +6,7 @@ This section describes how to set up selenese4j-maven-plugin.
 1. Add selenese4j-maven-plugin declaration to your pom
 
 	    	
-	<build>
+    	<build>
 		<plugins>
 			<plugin>
 				<groupId>com.github.raphc</groupId>
