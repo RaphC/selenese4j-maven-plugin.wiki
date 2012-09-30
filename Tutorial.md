@@ -38,18 +38,13 @@ e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-seleniu
     	# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
     	# default en_GB
     	i18n.messages.locale=en_GB
-    	#i18n.messages.locale=fr_FR
     	
     	#Base java source package
-    	basedTestsSourcesPackage=com.github.raphc.maven.plugins.selenese4j.test
+    	basedTestsSourcesPackage=org.mycompany.myproject.selenese4j.unit.test
     
     	# cle de template velocity
     	template.global.seleniumServerHost=localhost
     	template.global.seleniumServerPort=4400
     	template.global.browserDrivers=*firefox
-    	template.global.token3=token3_value
+    	template.global.appBaseUrl=https://localhost/my-project-context-root/
     	
-    	#cle de substitution html
-    	template.CallPageTestCase.token4=token4_value
-    	substitute.CallPageTestCase.token5=token5_value
-
