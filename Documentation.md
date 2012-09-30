@@ -2,6 +2,9 @@ Chapters
 
 ## Plugin configuration
 
+## Generation configuration
+The customization of generation is defined in the `selenese4j.properties` file
+
 ## Scenario Internationalisation 
 ### Defining locale
 ### Adding messages sources
