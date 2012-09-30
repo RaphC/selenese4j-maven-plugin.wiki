@@ -64,8 +64,7 @@ Here is an example
     	<body>
     	<table id="suiteTable" cellpadding="1" cellspacing="1" border="1" class="selenium"><tbody>
     	<tr><td><b>Test Suite</b></td></tr>
-    	<tr><td><a href="XXXXXXHtmlScenario.html">XXXXXXTestCase</a></td></tr>
+    	<tr><td><a href="./myhtml-selenium-scenario.html">MySeleniumTestCase</a></td></tr>
     	</tbody></table>
     	</body>
     	</html>
-
