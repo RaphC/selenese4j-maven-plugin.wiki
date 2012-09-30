@@ -56,14 +56,14 @@ Here is a sample
     	<tr>
     		<td>assertTextPresent</td>
     		<td>${messages.form.loginText}</td>
-	<td>true</td>
+    		<td>true</td>
     	</tr>
     	<tr>
     		<td>assertTitle</td>
     		<td>${messages.page.title}</td>
     		<td>true</td>
-    	    	</tr>
-    	    	<tr>
+    	</tr>
+    	<tr>
     		<td>{@snippet:java String popupID =selenium.getEval("{var windowId; for(var x in selenium.browserbot.openedWindows ) {windowId=x;} }");
     		selenium.waitForPopUp(popupID, "90000");selenium.selectWindow(popupID);selenium.windowFocus(); @snippet}
     		</td>
