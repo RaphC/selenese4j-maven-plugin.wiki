@@ -21,9 +21,9 @@ This section describes how to set up selenese4j-maven-plugin.
 		</plugins>
 	</build>
 
-selenese4jConfigurationDirectory : The plugin extra configuration directory<br/>
-scenariiRootDirectory : Path where your scenarii are stored.<br/>
-testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
+* selenese4jConfigurationDirectory : The plugin extra configuration directory<br/>
+* scenariiRootDirectory : Path where your scenarii are stored.<br/>
+* testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
 
 2. Add your selenium html scenario into the `scenariiRootDirectory` under a directory. (e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-selenium-scenario.html**)<br/>
 Here is a sample of content :<br/>
@@ -116,3 +116,59 @@ Here is an example
     	</html>
 
 6. Execute the plugin with the following command :  mvn clean test-compile<br/>
+The generated Java test classe `MySeleniumTestCase.java` looks like : 
+    
+	    	
+
+    	package com.github.raphc.maven.plugins.selenese4j.test.myscenario.myscenario;
+    	
+    	import java.io.BufferedReader;
+    	import java.io.File;
+    	import java.io.IOException;
+    	import java.io.InputStreamReader;
+    	import java.net.URL;
+    	import java.util.regex.Pattern;
+    	
+    	import org.apache.log4j.Logger;
+    	import org.junit.AfterClass;
+    	import org.junit.Assert;
+    	import org.junit.Before;
+    	import org.junit.BeforeClass;
+    	import org.junit.Test;
+    	
+    	import com.thoughtworks.selenium.*;
+    	
+    	public class CallPage.htmlTestCase {
+    	
+    		private static Logger logger = Logger.getLogger(CallPage.htmlTestCase.class);
+    		private static Selenium selenium;
+    	    
+    		@BeforeClass
+    		public static void setUp() throws Exception {
+    	    	selenium = new DefaultSelenium("localhost",4400, "*firefox", "${appBaseUrl}");
+    			selenium.start();
+    			selenium.windowMaximize();
+    		}
+    	  
+    		@Test
+    		public void test() throws Exception {
+    	    	
+    			selenium.open("login.html");
+    			selenium.waitForPageToLoad("5000");
+    			Assert.assertTrue("To access your session, please log in. ",selenium.isTextPresent("To access your session, please log in. "));
+    			Assert.assertEquals("Titile","Titile", selenium.getTitle());
+    		}
+    	  
+    		@AfterClass
+    		public static void tearDown() throws Exception {
+    			if(selenium != null){
+    				selenium.stop();
+    				selenium = null;
+    			}
+    		}
+    		
+    	  
+    	}
+
+
+
