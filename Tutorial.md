@@ -48,3 +48,23 @@ e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-seleniu
     	template.global.browserDrivers=*firefox
     	template.global.appBaseUrl=https://localhost/my-project-context-root/
     	
+4. Add a html suite file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
+5. Edit the file and declare the html scenario you want to convert into `testSourceGenerationDirectoryPath`<br/>
+Here is an example
+    
+	    	
+
+    	<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+  <title>Test Suite</title>
+</head>
+<body>
+<table id="suiteTable" cellpadding="1" cellspacing="1" border="1" class="selenium"><tbody>
+<tr><td><b>Test Suite</b></td></tr>
+<tr><td><a href="XXXXXXHtmlScenario.html">XXXXXXTestCase</a></td></tr>
+</tbody></table>
+</body>
+</html>
