@@ -92,7 +92,7 @@ Here is a sample of content :<br/>
     	template.global.seleniumServerHost=localhost
     	template.global.seleniumServerPort=4400
     	template.global.browserDrivers=*firefox
-    	template.global.appBaseUrl=https://localhost/my-project-context-root/
+    	template.global.appBaseUrl=http://localhost/my-project-context-root/
     	
 4. Add a html suite file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
 5. Edit the file and declare the html scenario you want to convert into `testSourceGenerationDirectoryPath`<br/>
@@ -120,7 +120,7 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     
 	    	
 
-    	package com.github.raphc.maven.plugins.selenese4j.test.myscenario.myscenario;
+    	package org.mycompany.myproject.selenese4j.unit.test.myscenario.myscenario;
     	
     	import java.io.BufferedReader;
     	import java.io.File;
@@ -138,14 +138,14 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     	
     	import com.thoughtworks.selenium.*;
     	
-    	public class CallPage.htmlTestCase {
+    	public class MySeleniumTestCase {
     	
-    		private static Logger logger = Logger.getLogger(CallPage.htmlTestCase.class);
+    		private static Logger logger = Logger.getLogger(MySeleniumTestCase.class);
     		private static Selenium selenium;
     	    
     		@BeforeClass
     		public static void setUp() throws Exception {
-    	    	selenium = new DefaultSelenium("localhost",4400, "*firefox", "${appBaseUrl}");
+    	    	selenium = new DefaultSelenium("localhost",4400, "*firefox", "http://localhost/my-project-context-root/");
     			selenium.start();
     			selenium.windowMaximize();
     		}
@@ -171,5 +171,4 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     		
     	  
     	}
-
 
