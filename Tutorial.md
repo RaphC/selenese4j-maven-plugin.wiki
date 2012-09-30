@@ -25,9 +25,8 @@ selenese4jConfigurationDirectory : The plugin extra configuration directory<br/>
 scenariiRootDirectory : Path where your scenarii are stored.<br/>
 testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
 
-2. Add your selenium html scenario into the `scenariiRootDirectory` under a directory.
-e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-selenium-scenario.html**<br/>
-Here is a sample
+2. Add your selenium html scenario into the `scenariiRootDirectory` under a directory. (e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-selenium-scenario.html**)<br/>
+Here is a sample of content :<br/>
 
 	    	
     	<?xml version="1.0" encoding="UTF-8"?>
@@ -74,8 +73,6 @@ Here is a sample
     	</tbody></table>
     	</body>
     	</html>
-
-
 
 3. Add/Create a `selenese4j.properties` file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
 4. Edit file and add the following keys :
