@@ -14,8 +14,8 @@ This section describes how to set up selenese4j-maven-plugin.
 				<version>1.0-SNAPSHOT</version>
 				<configuration>
 				<selenese4jConfigurationDirectory>${basedir}/src/main/resources/selenium/config</selenese4jConfigurationDirectory>
-	<scenariiRootDirectory>${basedir}/src/main/resources/selenium/html/scenarii</scenariiRootDirectory>
-	<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
+				<scenariiRootDirectory>${basedir}/src/main/resources/selenium/html/scenarii</scenariiRootDirectory>
+				<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
 				</configuration>
 			</plugin>
 		</plugins>
@@ -32,23 +32,24 @@ e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-seleniu
 4. Edit file and add the following keys :
     
 	    	
-    	\# scenario generation disabled list. If empty, all of the scenario file will be transformed
+    	# scenario generation disabled list. If empty, all of the scenario file will be transformed
     	scenarii.generation.disabled=
-	    
-	\# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
-	\# default en_GB
-	i18n.messages.locale=en_GB
-	\#i18n.messages.locale=fr_FR
+    		    
+    	# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
+    	# default en_GB
+    	i18n.messages.locale=en_GB
+    	#i18n.messages.locale=fr_FR
+    	
+    	#Base java source package
+    	basedTestsSourcesPackage=com.github.raphc.maven.plugins.selenese4j.test
     
-    \#Base java source package
-    basedTestsSourcesPackage=com.github.raphc.maven.plugins.selenese4j.test
-    
-    \# cle de template velocity
-    template.global.seleniumServerHost=localhost
-    template.global.seleniumServerPort=4400
-    template.global.browserDrivers=*firefox
-    template.global.token3=token3_value
-    
-    \#cle de substitution html
-    template.CallPageTestCase.token4=token4_value
-    substitute.CallPageTestCase.token5=token5_value
+    	# cle de template velocity
+    	template.global.seleniumServerHost=localhost
+    	template.global.seleniumServerPort=4400
+    	template.global.browserDrivers=*firefox
+    	template.global.token3=token3_value
+    	
+    	#cle de substitution html
+    	template.CallPageTestCase.token4=token4_value
+    	substitute.CallPageTestCase.token5=token5_value
+
