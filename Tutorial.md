@@ -31,8 +31,9 @@ e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**myhtml-seleniu
 3. Add/Create a `selenese4j.properties` file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
 4. Edit file and add the following keys :
     
-	\# scenario generation disabled list. If empty, all of the scenario file will be transformed
-	scenarii.generation.disabled=
+	    	
+    	\# scenario generation disabled list. If empty, all of the scenario file will be transformed
+    	scenarii.generation.disabled=
 	    
 	\# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
 	\# default en_GB
