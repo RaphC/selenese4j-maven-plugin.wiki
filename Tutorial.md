@@ -4,7 +4,8 @@ This section describes how to set up selenese4j-maven-plugin.
 # Step by step
 
 1. Add selenese4j-maven-plugin declaration to your pom
-    
+
+	    	
 	<build>
 		<plugins>
 			<plugin>
