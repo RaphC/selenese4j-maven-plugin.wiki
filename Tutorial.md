@@ -66,8 +66,8 @@ Here is a sample of content :<br/>
     		<td>{@snippet:java String popupID =selenium.getEval("{var windowId; for(var x in selenium.browserbot.openedWindows ) {windowId=x;} }");
     		selenium.waitForPopUp(popupID, "90000");selenium.selectWindow(popupID);selenium.windowFocus(); @snippet}
     		</td>
-    		<td>${messages.page.title}</td>
-    		<td>true</td>
+    		<td></td>
+    		<td></td>
     	</tr>
     	
     	</tbody></table>
@@ -157,6 +157,8 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     			selenium.waitForPageToLoad("5000");
     			Assert.assertTrue("To access your session, please log in. ",selenium.isTextPresent("To access your session, please log in. "));
     			Assert.assertEquals("Titile","Titile", selenium.getTitle());
+    			String popupID =selenium.getEval("{var windowId; for(var x in selenium.browserbot.openedWindows ) {windowId=x;} }");
+    			selenium.waitForPopUp(popupID, "90000");selenium.selectWindow(popupID);selenium.windowFocus();
     		}
     	  
     		@AfterClass
@@ -169,6 +171,5 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     		
     	  
     	}
-
 
 
