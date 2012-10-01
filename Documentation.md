@@ -2,6 +2,11 @@ Chapters
 
 ## Plugin configuration
 
+* selenese4jConfigurationDirectory : ${basedir}/src/it/resources/selenium4j/
+* scenariiRootDirectory : ${basedir}/src/it/resources/selenium
+* testSourceGenerationDirectoryPath : ${basedir}/target/generated-it-java
+* overrideTemplatesDirectoryPath : file:${basedir}/src/it/resources/selenium4j/slimpay-templates
+
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
 
@@ -14,4 +19,3 @@ The customization of generation is defined in the `selenese4j.properties` file
 
 ## Inject java snippet
 ### Writing java snippet into scenario
-
