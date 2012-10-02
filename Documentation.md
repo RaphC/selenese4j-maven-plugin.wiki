@@ -7,6 +7,10 @@ Chapters
 * testSourceGenerationDirectoryPath : ${basedir}/target/generated-it-java
 * overrideTemplatesDirectoryPath : file:${basedir}/src/it/resources/selenium4j/slimpay-templates
 
+The `XXXXTestCase` and `OrderTestSuite` customized templates have to be named :
+* junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation
+* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation
+
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
 
