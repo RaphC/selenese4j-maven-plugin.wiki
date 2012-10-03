@@ -38,10 +38,9 @@ The customization of generation is defined in the `selenese4j.properties` file
 		#cle de substitution html
 		# correspond au nom du fichier + TestCase
 		# token à manipuler dans la source html du scenario selenium
-		substitute.XXXXTpeTestCase.prefix.token2=my_token2_value
+		substitute.XXXXTestCase.token2=my_token2_value
 		
-		# cle de template active par le scenario XXXXTestCase (dans le cas où il existe un
-		# template personnalisé
+		# cle de template active par le scenario XXXXTestCase (dans le cas où il existe un template personnalisé
 		template.XXXXTestCase.token1=my_token1_value
 
 		
