@@ -63,6 +63,29 @@ If the `overrideTemplatesDirectoryPath` is defined but no templates with the pre
 ### Classpath reference
 TODO
 
+## Scenario variabilisation
+### The substitute keys
+It is possible to replace or add any keys into your html selenium scenario. This feature offers a way to modify scenario content generation between to different configurations without modifying the html file.
+
+To perform this, you just have to put your token into yout html file :
+		<tr>
+			<td>clickAndWait</td>
+			<td>link=My_link</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>type</td>
+			<td>name=file</td>
+			<td>${bic.file.to.import}</td>
+		</tr>
+		<tr>
+			<td>clickAndWait</td>
+			<td>name=add</td>
+			<td></td>
+		</tr>
+		<tr>
+
+
 ## Scenario Internationalisation 
 ### Defining locale
 ### Adding messages sources
