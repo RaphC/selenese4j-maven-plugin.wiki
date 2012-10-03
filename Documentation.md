@@ -15,7 +15,40 @@ The generated Java source file could then executed by the surefire or failsafe p
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
 
-NB :
+# scenario generation disabled list. If empty, all of the scenario file will be transformed
+# CallLoginPage.html AttachClientSite.html LoginBackOfficeAsAdmin.html CreateSlimpayClient.html CustomizeBackOfficeClientMenu.html LoginBackOfficeAsUser.html InitializeTpe.html 
+# SignMandate.html CreateNewDirectDebitCustomerBackOfficeClient.html GeneratePrefilledMandateBackOfficeClient.html SearchDirectDebitCustomerBackOfficeClient.html 
+#SearchRegisteredMandate.html SeeMandatePrefilledGeneratedHistoryBackOfficeClient.html CancelDirectDebitCustomerBackOfficeClient.html RegisterPrefilledMandateBackOfficeClient.html
+#RegisterAdpBackOfficeClient.html
+#scenarii.generation.disabled=CallLoginPage.html AttachClientSite.html LoginBackOfficeAsAdmin.html CreateSlimpayClient.html CustomizeBackOfficeClientMenu.html LoginBackOfficeAsUser.html InitializeTpe.html SignMandate.html CreateNewDirectDebitCustomerBackOfficeClient.html GeneratePrefilledMandateBackOfficeClient.html SearchDirectDebitCustomerBackOfficeClient.html SearchRegisteredMandate.html SeeMandatePrefilledGeneratedHistoryBackOfficeClient.html CancelDirectDebitCustomerBackOfficeClient.html RegisterPrefilledMandateBackOfficeClient.html RegisterAdpBackOfficeClient.html 
+scenarii.generation.disabled=CancelDirectDebitCustomerBackOfficeClient.html
+
+# accepted drivers: HtmlUnitDriver, FirefoxDriver, ChromeDriver, InternetExplorerDriver
+driver=FirefoxDriver
+
+# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
+# default en_GB
+i18n.messages.locale=en_GB
+#i18n.messages.locale=fr_FR
+
+#Base java source package
+basedTestsSourcesPackage=fr.slimpay.it
+
+# cle de template velocity
+template.global.seleniumServerHost=localhost
+template.global.seleniumServerPort=4400
+template.global.browserDrivers=*firefox
+
+-- cle de template de portée globale
+template.global.itmonitorBaseUrl=http://127.0.0.1:8280/slmp-it-monitor/services/dataset/executePlan/
+
+#cle de substitution html
+# correspond au nom du fichier + TestCase
+-- token à manipuler dans la source html du scenario selenium
+substitute.XXXXTpeTestCase.prefix.token2=my_token2_value
+-- cle de template active par le scenario XXXXTestCase (dans le cas où il existe un
+-- template personnalisé
+template.XXXXTestCase.token1=my_token1_value
 
 ## Customizing generation 
 You can customized source generation by writing your own Velocity templates. The customized templates can be provided through an external directory or through a jar file added to the classpath
