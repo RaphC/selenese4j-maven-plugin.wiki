@@ -32,16 +32,19 @@ The customization of generation is defined in the `selenese4j.properties` file
 		template.global.seleniumServerPort=4400
 		template.global.browserDrivers=*firefox
 
-		# cle de template de portée globale
+		# clé de template de portée globale
+		# Prennent la forme ${template.global.xxxxxxx}
 		template.global.token3=my_token3_value
 		
-		# cle de substitution html. Prennent la forme ${substitute.YYYYYY.xxxxxxx}
+		# clé de substitution html. 
+		# Prennent la forme ${substitute.YYYYYY.xxxxxxx}
 		# YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
 		# token à manipuler dans la source html du scenario selenium
 		substitute.XXXXTestCase.token2=my_token2_value
 		
-		# cle de template active par le scenario XXXXTestCase (dans le cas où il existe un template personnalisé). Prennent la forme ${template.YYYYYY.xxxxxxx}
-	    # YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
+		# clé de template active par le scénario XXXXTestCase (dans le cas où il existe un template personnalisé). 
+		# Prennent la forme ${template.YYYYYY.xxxxxxx}
+		# YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
 		template.XXXXTestCase.token1=my_token1_value
 
 		
