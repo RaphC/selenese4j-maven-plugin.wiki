@@ -67,7 +67,7 @@ TODO
 ### The substitute keys
 It is possible to replace or add any keys into your html selenium scenario. This feature offers a way to modify scenario content generation between to different configurations without modifying the html file.
 
-To perform this, you just have to put your token into yout html file :
+To perform this, you just have to put your token `my.token.to.use` into yout html file :
 
 	    	
     	
@@ -79,7 +79,7 @@ To perform this, you just have to put your token into yout html file :
 		<tr>
 			<td>type</td>
 			<td>name=file</td>
-			<td>${bic.file.to.import}</td>
+			<td>${my.token.to.use}</td>
 		</tr>
 		<tr>
 			<td>clickAndWait</td>
@@ -87,6 +87,12 @@ To perform this, you just have to put your token into yout html file :
 			<td></td>
 		</tr>
 		<tr>
+
+And to add the following key `substitute.XXXXTestCase.my.token.to.use` into your `selenese4j.properties`
+
+	    	
+    	
+		substitute.XXXXTestCase.my.token.to.use=my_token_value
 
 
 ## Scenario Internationalisation 
