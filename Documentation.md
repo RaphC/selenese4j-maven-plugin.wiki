@@ -68,6 +68,9 @@ TODO
 It is possible to replace or add any keys into your html selenium scenario. This feature offers a way to modify scenario content generation between to different configurations without modifying the html file.
 
 To perform this, you just have to put your token into yout html file :
+
+	    	
+    	
 		<tr>
 			<td>clickAndWait</td>
 			<td>link=My_link</td>
