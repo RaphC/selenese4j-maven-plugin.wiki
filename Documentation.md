@@ -20,7 +20,7 @@ The customization of generation is defined in the `selenese4j.properties` file
 		# scenario generation disabled list. If empty, all of the scenario file will be transformed
 		scenarii.generation.disabled=
 		
-		# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx}
+		# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx} definies dans les scenario html
 		# default en_GB
 		i18n.messages.locale=fr_FR
 		
@@ -35,12 +35,13 @@ The customization of generation is defined in the `selenese4j.properties` file
 		# cle de template de portée globale
 		template.global.token3=my_token3_value
 		
-		#cle de substitution html
-		# correspond au nom du fichier + TestCase
+		# cle de substitution html. Prennent la forme ${substitute.YYYYYY.xxxxxxx}
+		# YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
 		# token à manipuler dans la source html du scenario selenium
 		substitute.XXXXTestCase.token2=my_token2_value
 		
-		# cle de template active par le scenario XXXXTestCase (dans le cas où il existe un template personnalisé
+		# cle de template active par le scenario XXXXTestCase (dans le cas où il existe un template personnalisé). Prennent la forme ${template.YYYYYY.xxxxxxx}
+	    # YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
 		template.XXXXTestCase.token1=my_token1_value
 
 		
