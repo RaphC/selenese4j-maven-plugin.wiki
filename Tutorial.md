@@ -97,7 +97,12 @@ The compilation of the java source created by this plugin requires the following
     	</body>
     	</html>
 
-3. Add/Create a `selenese4j.properties` file into a sub-directory (can be named by the tested project name) under the `scenariiRootDirectory` directory. (e.g : /src/main/resources/selenium/html/scenarii/**myproject**/ ). Edit file and add the following keys :
+3. Add a messages.properties file into a sub-directory (can be named by the tested project name) under the `scenariiRootDirectory` directory. (e.g  : /src/main/resources/selenium/html/scenarii/**myproject**/**messages.properties**). This file gives the i18n message key which will be used to convert `${messages.xxxxx}` element<br/>
+
+	    	page.title=Title
+    	
+
+4. Add/Create a `selenese4j.properties` file into a sub-directory (can be named by the tested project name) under the `scenariiRootDirectory` directory. (e.g : /src/main/resources/selenium/html/scenarii/**myproject**/ ). Edit file and add the following keys :
     
 	    	
     	# scenario generation disabled list. If empty, all of the scenario file will be transformed
