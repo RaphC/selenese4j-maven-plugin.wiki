@@ -70,7 +70,7 @@ If you want to run tests witout order you can simply configure this like that :
 				</executions>
 			</plugin>
 
-If you want to run tests with the suite order, you will add the _<includes>_ tag with the pattern `**/it/**/OrderedTestSuite*` :
+If you want to run tests with the suite order, you will add the `<includes>` tag with the pattern `**/it/**/OrderedTestSuite*` :
 
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
