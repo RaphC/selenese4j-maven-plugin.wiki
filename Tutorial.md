@@ -251,7 +251,7 @@ In order to add the generated java test classes to the project build :
 			</executions>
 		</plugin>
 
-* Adding generated test directory to the maven test-sources propertt with the build-helper-maven-plugin :
+* Add generated test directory to the maven test-sources propertt with the build-helper-maven-plugin :
 
     	<plugin>
 		<groupId>org.codehaus.mojo</groupId>
