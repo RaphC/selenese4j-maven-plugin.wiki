@@ -94,7 +94,7 @@ This section describes how to set up selenese4j-maven-plugin.
     	template.global.browserDrivers=*firefox
     	template.global.appBaseUrl=http://localhost/my-project-context-root/
     	
-4. Create the file `suite.html` under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory. This file list the scenario you want transform and is used to generated the OrderTestSuite.java
+4. Create the file `suite.html` under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory. This file list the scenario you want transform and is used to generated the `OrderTestSuite.java`
 
 5. Edit the file and add scenario you want to transform. Here is an example.
 	    	
@@ -199,3 +199,25 @@ The generated Java test classe `OrderTestSuite.java` looks like :
 
 
 # Adding your generated java test classes to your build
+
+In order to set a end to end testing integration sequence, you can build the following lifecycle :
+
+* Build your generated java test classes with selenese4j-maven-plugin
+* Adding generated test directory to the with build-helper-maven-plugin
+
+    	<plugin>
+		<groupId>org.codehaus.mojo</groupId>
+		<artifactId>build-helper-maven-plugin</artifactId>
+		<version>1.7</version>
+		<executions>
+		        <execution>
+		            <phase>generate-test-sources</phase>
+		            <goals><goal>add-test-source</goal></goals>
+		            <configuration>
+		                <sources>
+		                    <source>${basedir}/target/generated-it-java</source>
+		                </sources>
+		            </configuration>
+		        </execution>
+		    </executions>
+		</plugin>
