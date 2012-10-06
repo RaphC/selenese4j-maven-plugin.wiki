@@ -1,4 +1,3 @@
-
 pom.xml
 
 
@@ -99,7 +98,7 @@ pom.xml
 		                    <debug>true</debug>
 		                    <background>true</background>
 		                    <logOutput>true</logOutput> 
-<firefoxProfileTemplate>${basedir}/src/it/resources/drivers/firefox/profiles/selenium</firefoxProfileTemplate>
+		                    <firefoxProfileTemplate>${basedir}/src/it/resources/drivers/firefox/profiles/selenium</firefoxProfileTemplate>
 		                </configuration>
 	                </execution>
 	                <execution>
@@ -113,7 +112,7 @@ pom.xml
 			</plugin>
 		</plugins>
 	</build>
-
+		                    
 	<dependencies>
 		<dependency>
 		    <groupId>org.seleniumhq.selenium.client-drivers</groupId>
