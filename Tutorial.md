@@ -26,17 +26,17 @@ This section describes how to set up selenese4j-maven-plugin.
       * testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
       * overrideTemplatesDirectoryPath : the directory where customized templates are stored.<br />
  
- The compilation of the java source created by this plugin requires the following dependencies
+ The compilation of the java source created by this plugin requires the following dependencies.<br/>
 	    	
     	<dependencies>
-		<dependency>
-		    <groupId>org.seleniumhq.selenium.client-drivers</groupId>
-			<artifactId>selenium-java-client-driver</artifactId>
-		    <version>1.0.2</version>
-		</dependency>
-		<dependency>
-			<groupId>log4j</groupId>
-			<artifactId>log4j</artifactId>
+    		<dependency>
+		   <groupId>org.seleniumhq.selenium.client-drivers</groupId>
+		   <artifactId>selenium-java-client-driver</artifactId>
+		   <version>1.0.2</version>
+    		</dependency>
+    		<dependency>
+		   <groupId>log4j</groupId>
+		   <artifactId>log4j</artifactId>
 		</dependency>
 		<dependency>
 		    <groupId>junit</groupId>
