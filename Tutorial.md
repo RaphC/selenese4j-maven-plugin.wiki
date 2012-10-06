@@ -14,8 +14,7 @@ This section describes how to set up selenese4j-maven-plugin.
 				<configuration>
 				<selenese4jConfigurationDirectory>${basedir}/src/main/resources/selenium/config</selenese4jConfigurationDirectory>
 				<scenariiRootDirectory>${basedir}/src/main/resources/selenium/html/scenarii</scenariiRootDirectory>
-				<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
-				<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/slimpay-templates</overrideTemplatesDirectoryPath>
+				
 				</configuration>
 			</plugin>
 		</plugins>
