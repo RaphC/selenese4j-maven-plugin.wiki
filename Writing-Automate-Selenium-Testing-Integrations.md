@@ -140,7 +140,8 @@ If you want to run tests with the suite order, you will add the `<includes>` tag
         	</plugin>
 
 
-* Configure the selenium-maven-plugin to start selenium server before running testing integration.
+* Configure the selenium-maven-plugin to start selenium server before running testing integration.<br/>
+The configuration depends on your envirnment and context. For further information please refer to the  [selenium-maven-plugin](http://mojo.codehaus.org/selenium-maven-plugin/) documentation.
 
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
@@ -160,11 +161,8 @@ If you want to run tests with the suite order, you will add the `<includes>` tag
 		                    <systemProperties>
 		                    	<file.encoding>UTF-8</file.encoding>
 		                    </systemProperties>
-		                    <avoidProxy>true</avoidProxy>
-		                    <debug>true</debug>
 		                    <background>true</background>
 		                    <logOutput>true</logOutput> 
-		                    <firefoxProfileTemplate>${basedir}/src/it/resources/drivers/firefox/profiles/selenium</firefoxProfileTemplate>
 		                </configuration>
 	                </execution>
 	                <execution>
