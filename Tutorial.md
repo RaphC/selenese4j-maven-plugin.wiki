@@ -26,7 +26,7 @@ This section describes how to set up selenese4j-maven-plugin.
 * testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
 * overrideTemplatesDirectoryPath : the directory where customized templates are stored.<br />
 
-This plugin requires the following dependencies
+The compilation of the java source created by this plugin requires the following dependencies
 	    	
     		<dependencies>
 		<dependency>
