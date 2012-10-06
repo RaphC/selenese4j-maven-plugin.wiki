@@ -3,6 +3,7 @@ This section describes how to set up selenese4j-maven-plugin.
 
 # Step by step
 
+
 1. Add selenese4j-maven-plugin declaration to your pom
 	    	
     	<build>
@@ -103,7 +104,10 @@ The compilation of the java source created by this plugin requires the following
 	    	
 	    	form.loginText=To access your session, please log in.
 	    	other.msg.text=I am anoter text message
-    	
+
+NB : To specify a `messages.properties` for a particular Locale, you just have to add the Locale value as a prefix (e.g : messages_fr.properties). If no locale are defined in the selenese4j.properties the default `messages.properties` will be used to convert i18n tokens.
+
+  	
 
 4. Add/Create a `selenese4j.properties` file into a sub-directory (can be named by the tested project name) under the `scenariiRootDirectory` directory. (e.g : /src/main/resources/selenium/html/scenarii/**myproject**/ ). Edit file and add the following keys :
     
