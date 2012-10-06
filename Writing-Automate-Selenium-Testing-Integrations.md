@@ -43,7 +43,7 @@ In order to set a end to end testing integration sequence, you can build the fol
 		    </executions>
 		</plugin>
 
-* Configure the maven-failsafe-plugin. 
+* Configure the maven-failsafe-plugin.<br/> 
 If you want to run tests witout order you can simply configure this like that :
 
 			<plugin>
