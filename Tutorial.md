@@ -94,10 +94,10 @@ This section describes how to set up selenese4j-maven-plugin.
     	template.global.browserDrivers=*firefox
     	template.global.appBaseUrl=http://localhost/my-project-context-root/
     	
-4. Add a html suite file under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory
-5. Edit the file and declare the html scenario you want to convert into `testSourceGenerationDirectoryPath`<br/>
+4. Create the file `suite.html` under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory. This file list the scenario you want transform and is used to generated the OrderTestSuite.java
+
+5. Edit the file and add scenario you want to transform.<br/>
 Here is an example
-    
 	    	
 
     	<?xml version="1.0" encoding="UTF-8"?>
@@ -115,7 +115,7 @@ Here is an example
     	</body>
     	</html>
 
-6. Execute the plugin with the following command :  mvn clean test-compile<br/>
+6. Execute the plugin with the following command :  mvn clean test-compile. If configuration and scenario files are valid, the plugin will generate a`MySeleniumTestCase.java` file and a`OrdererTestSuite.java` file under `testSourceGenerationDirectoryPath` directory  <br/>
 The generated Java test classe `MySeleniumTestCase.java` looks like : 
     
 	    	
@@ -173,6 +173,32 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     	}
 
 
+The generated Java test classe `OrderTestSuite.java` looks like : 
+
+    	/**
+    	 * 
+    	 */
+    	package fr.slimpay.it.slimpay;
+    	
+    	import org.junit.runner.RunWith;
+    	import org.junit.runners.Suite;
+    	import org.junit.runners.Suite.SuiteClasses;
+    	
+    	import fr.slimpay.it.slimpay.SeeImportedSlimpayMandatesByFileBackOfficeAdminTestCase;
+    	
+    	/**
+    	 * @author Raphael
+    	 *
+    	 */
+    	@RunWith(Suite.class)
+    	@SuiteClasses({
+    	 fr.slimpay.it.slimpay.CallLoginPageTestCase.class,
+    	 fr.slimpay.it.slimpay.LoginBackOfficeAsAdminTestCase.class,
+    	 fr.slimpay.it.slimpay.SeeAvailablesProfilesBackOfficeAdminTestCase.class
+    	})
+    	public class OrderedTestSuite {}
+    	
+
+
 
 # Adding your generated java test classes to your build
-
