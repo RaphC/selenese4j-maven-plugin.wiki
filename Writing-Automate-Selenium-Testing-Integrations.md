@@ -140,7 +140,7 @@ If you want to run tests with the suite order, you will add the `<includes>` tag
         	</plugin>
 
 
-* Configure the selenium-maven-plugin to start selenium server before running testing integration and stop it after.<br/>
+* Configure the selenium-maven-plugin to start selenium server before running testing integration and stop it.<br/>
 The configuration depends on your envirnment and context. For further information please refer to the  [selenium-maven-plugin](http://mojo.codehaus.org/selenium-maven-plugin/) documentation.
 
 			<plugin>
