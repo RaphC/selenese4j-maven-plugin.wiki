@@ -43,6 +43,35 @@ In order to set a end to end testing integration sequence, you can build the fol
 		    </executions>
 		</plugin>
 
+* Configure the maven-failsafe-plugin. 
+If you want to run tests witout order you can simply configure this like that :
+
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-failsafe-plugin</artifactId>
+				<version>2.7.2</version>
+				<configuration>
+					<reportsDirectory>${basedir}/target/surefire-reports</reportsDirectory>
+             		<redirectTestOutputToFile>true</redirectTestOutputToFile>
+				</configuration>
+				<executions>
+					<execution>
+						<id>integration-test</id>
+						<goals>
+							<goal>integration-test</goal>
+						</goals>
+					</execution>
+					<execution>
+						<id>verify</id>
+						<goals>
+							<goal>verify</goal>
+						</goals>
+					</execution>
+				</executions>
+			</plugin>
+
+If you want to run tests with the suite order, you will add the includes tag with the pattern **/it/**/OrderedTestSuite* :
+
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-failsafe-plugin</artifactId>
@@ -69,6 +98,10 @@ In order to set a end to end testing integration sequence, you can build the fol
 					</execution>
 				</executions>
 			</plugin>
+
+
+* Configure the maven-surefire-plugin to exclude the generated tests classes from process-test-source goal.
+
 			<plugin>
 	            <groupId>org.apache.maven.plugins</groupId>
 	            <artifactId>maven-surefire-plugin</artifactId>
