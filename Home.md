@@ -1,6 +1,6 @@
 # Introduction
 
-The selenese4j-maven-plugin provides a way to convert selenium html scenario to Junit classes.
+The selenese4j-maven-plugin provides a way to convert selenium html scenario to Junit classes. A Suite test class is also generated if you want to run all of your Junit test Classes with a particular order. 
 It supports internationalisation (i18n) and tokenization of all parts of a selenese command. It is also possible to inject java snippet directly from html scenario. Refer to the others section to get further information.
 
 [Tutorial](wiki/Tutorial)<br/>
