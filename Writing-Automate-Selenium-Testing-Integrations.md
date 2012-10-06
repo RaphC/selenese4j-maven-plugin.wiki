@@ -111,6 +111,10 @@ If you want to run tests with the suite order, you will add the `<includes>` tag
 				    </excludes>
 	            </configuration>
         	</plugin>
+
+
+* Configure the selenium-maven-plugin to start selenium server before running testing integration.
+
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
 				<artifactId>selenium-maven-plugin</artifactId>
