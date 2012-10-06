@@ -96,8 +96,7 @@ This section describes how to set up selenese4j-maven-plugin.
     	
 4. Create the file `suite.html` under the  /src/main/resources/selenium/html/scenarii/**myproject**/ directory. This file list the scenario you want transform and is used to generated the OrderTestSuite.java
 
-5. Edit the file and add scenario you want to transform.<br/>
-Here is an example
+5. Edit the file and add scenario you want to transform. Here is an example.
 	    	
 
     	<?xml version="1.0" encoding="UTF-8"?>
