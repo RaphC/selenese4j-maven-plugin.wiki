@@ -173,3 +173,8 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     		
     	  
     	}
+
+
+
+# Adding your generated java test classes to your build
+
