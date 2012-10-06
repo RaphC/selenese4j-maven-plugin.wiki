@@ -120,7 +120,7 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     
 	    	
 
-    	package org.mycompany.myproject.selenese4j.unit.test.**myproject**;
+    	package org.mycompany.myproject.selenese4j.unit.test.myproject;
     	
     	import java.io.BufferedReader;
     	import java.io.File;
@@ -156,7 +156,7 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     			selenium.open("login.html");
     			selenium.waitForPageToLoad("5000");
     			Assert.assertTrue("To access your session, please log in. ",selenium.isTextPresent("To access your session, please log in. "));
-    			Assert.assertEquals("Titile","Titile", selenium.getTitle());
+    			Assert.assertEquals("Titile","Title", selenium.getTitle());
     			String popupID =selenium.getEval("{var windowId; for(var x in selenium.browserbot.openedWindows ) {windowId=x;} }");
     			selenium.waitForPopUp(popupID, "90000");selenium.selectWindow(popupID);selenium.windowFocus();
     		}
@@ -178,13 +178,13 @@ The generated Java test classe `OrderTestSuite.java` looks like :
     	/**
     	 * 
     	 */
-    	package fr.slimpay.it.slimpay;
+    	package org.mycompany.myproject.selenese4j.unit.test.myproject;
     	
     	import org.junit.runner.RunWith;
     	import org.junit.runners.Suite;
     	import org.junit.runners.Suite.SuiteClasses;
     	
-    	import fr.slimpay.it.slimpay.SeeImportedSlimpayMandatesByFileBackOfficeAdminTestCase;
+    	import org.mycompany.myproject.selenese4j.unit.test.myproject.MySeleniumTestCase;
     	
     	/**
     	 * @author Raphael
@@ -192,9 +192,7 @@ The generated Java test classe `OrderTestSuite.java` looks like :
     	 */
     	@RunWith(Suite.class)
     	@SuiteClasses({
-    	 fr.slimpay.it.slimpay.CallLoginPageTestCase.class,
-    	 fr.slimpay.it.slimpay.LoginBackOfficeAsAdminTestCase.class,
-    	 fr.slimpay.it.slimpay.SeeAvailablesProfilesBackOfficeAdminTestCase.class
+    	 org.mycompany.myproject.selenese4j.unit.test.myproject.MySeleniumTestCase.class
     	})
     	public class OrderedTestSuite {}
     	
