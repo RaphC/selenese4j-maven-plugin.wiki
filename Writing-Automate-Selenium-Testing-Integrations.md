@@ -100,7 +100,7 @@ If you want to run tests with the suite order, you will add the includes tag wit
 			</plugin>
 
 
-* Configure the maven-surefire-plugin to exclude the generated tests classes from process-test-source goal.
+* Configure the maven-surefire-plugin to exclude the generated tests classes from the maven _test_ goal.
 
 			<plugin>
 	            <groupId>org.apache.maven.plugins</groupId>
