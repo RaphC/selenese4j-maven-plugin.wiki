@@ -1,65 +1,9 @@
 
-
 pom.xml
 
 
 	<build>
 		<plugins>
-			<!-- <plugin>
-				<groupId>org.codehaus.mojo</groupId>  
-				<artifactId>exec-maven-plugin</artifactId>  
-				<version>1.2.1</version>
-				<configuration>  
-					<mainClass>org.roussev.selenium4j.transform.Transformer</mainClass>
-					<arguments>
-						<argument>unmanaged</argument>
-						<argument>file:${basedir}/src/it/resources/selenium4j/slimpay-templates</argument>
-						<argument>g-12</argument>
-					</arguments>
-					<includePluginDependencies>true</includePluginDependencies>
-				</configuration>
-				<executions>
-					<execution>
-						<id>generate-selenium-test-sources</id>
-						<phase>generate-test-sources</phase>
-						<goals>
-							<goal>java</goal>
-						</goals>
-					</execution>
-				</executions>
-				<dependencies>
-					<dependency>
-						<groupId>log4j</groupId>
-						<artifactId>log4j</artifactId>
-						<version>1.2.14</version>
-					</dependency>
-					<dependency>
-				        <groupId>org.seleniumhq.selenium</groupId>
-				        <artifactId>selenium-java</artifactId>
-				        <version>2.24.1</version>
-			    	</dependency>
-					<dependency>
-						<groupId>org.apache.velocity</groupId>
-						<artifactId>velocity</artifactId>
-						<version>1.7</version>
-					</dependency>
-					<dependency>
-						<groupId>commons-lang</groupId>
-						<artifactId>commons-lang</artifactId>
-						<version>2.6</version>
-					</dependency>
-					<dependency>
-						<groupId>commons-collections</groupId>
-						<artifactId>commons-collections</artifactId>
-						<version>20040616</version>
-					</dependency>
-			        <dependency>
-						<groupId>org.kohsuke</groupId>
-						<artifactId>parallel-junit</artifactId>
-						<version>1.1</version>
-					</dependency>
-				</dependencies>
-			</plugin> -->
 			<plugin>
 				<groupId>com.github.raphc</groupId>
 				<artifactId>selenese4j-maven-plugin</artifactId>  
@@ -69,7 +13,7 @@ pom.xml
 					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
 					<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
 					<includePluginDependencies>true</includePluginDependencies>
-					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/slimpay-templates</overrideTemplatesDirectoryPath>
+					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/my-templates</overrideTemplatesDirectoryPath>
 				</configuration>
 				<executions>
 					<execution>
@@ -80,38 +24,6 @@ pom.xml
 						</goals>
 					</execution>
 				</executions>
-				<!-- <dependencies>
-					<dependency>
-						<groupId>log4j</groupId>
-						<artifactId>log4j</artifactId>
-						<version>1.2.14</version>
-					</dependency>
-					<dependency>
-				        <groupId>org.seleniumhq.selenium</groupId>
-				        <artifactId>selenium-java</artifactId>
-				        <version>2.24.1</version>
-			    	</dependency>
-					<dependency>
-						<groupId>org.apache.velocity</groupId>
-						<artifactId>velocity</artifactId>
-						<version>1.7</version>
-					</dependency>
-					<dependency>
-						<groupId>commons-lang</groupId>
-						<artifactId>commons-lang</artifactId>
-						<version>2.6</version>
-					</dependency>
-					<dependency>
-						<groupId>commons-collections</groupId>
-						<artifactId>commons-collections</artifactId>
-						<version>20040616</version>
-					</dependency>
-			        <dependency>
-						<groupId>org.kohsuke</groupId>
-						<artifactId>parallel-junit</artifactId>
-						<version>1.1</version>
-					</dependency>
-				</dependencies> -->
 			</plugin>
 	        <plugin>
 			    <groupId>org.codehaus.mojo</groupId>
@@ -185,15 +97,9 @@ pom.xml
 		                    </systemProperties>
 		                    <avoidProxy>true</avoidProxy>
 		                    <debug>true</debug>
-		              		<!-- <timeout>30</timeout> 
-		                    <browserSessionReuse>true</browserSessionReuse>-->
 		                    <background>true</background>
 		                    <logOutput>true</logOutput> 
-		                  	<!--  <browser>*piiexplore</browser> -->
-		                  	<!-- <forcedBrowserMode>*firefox</forcedBrowserMode>
-		                  	<forcedBrowserMode>*iehta</forcedBrowserMode> -->
-		                  	<firefoxProfileTemplate>${basedir}/src/it/resources/drivers/firefox/profiles/selenium</firefoxProfileTemplate>
-		                  	<!-- <trustAllSSLCertificates>true</trustAllSSLCertificates> -->
+<firefoxProfileTemplate>${basedir}/src/it/resources/drivers/firefox/profiles/selenium</firefoxProfileTemplate>
 		                </configuration>
 	                </execution>
 	                <execution>
@@ -209,11 +115,6 @@ pom.xml
 	</build>
 
 	<dependencies>
-		<dependency>
-			<groupId>fr.slimpay.tools</groupId>
-			<artifactId>selenium4j-lib</artifactId>
-			<version>1.0-SNAPSHOT</version>
-		</dependency>
 		<dependency>
 		    <groupId>org.seleniumhq.selenium.client-drivers</groupId>
 			<artifactId>selenium-java-client-driver</artifactId>
