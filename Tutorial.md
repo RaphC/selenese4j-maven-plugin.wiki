@@ -225,9 +225,9 @@ The generated Java test classe `OrderTestSuite.java` looks like :
 
 # Adding your generated java test classes to your build
 
-In order to set a end to end testing integration sequence, you can build the following lifecycle :
+In order to add the generated java test classes to the project build :
 
-* Build your generated java test classes with selenese4j-maven-plugin
+* Configure the selenese4j-maven-plugin
 
     	<plugin>
 			<groupId>com.github.raphc</groupId>
@@ -251,7 +251,7 @@ In order to set a end to end testing integration sequence, you can build the fol
 			</executions>
 		</plugin>
 
-* Adding generated test directory to the with build-helper-maven-plugin
+* Adding generated test directory to the maven test-sources propertt with the build-helper-maven-plugin :
 
     	<plugin>
 		<groupId>org.codehaus.mojo</groupId>
