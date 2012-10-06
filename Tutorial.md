@@ -28,7 +28,7 @@ This section describes how to set up selenese4j-maven-plugin.
  
  The compilation of the java source created by this plugin requires the following dependencies
 	    	
-    		<dependencies>
+    	<dependencies>
 		<dependency>
 		    <groupId>org.seleniumhq.selenium.client-drivers</groupId>
 			<artifactId>selenium-java-client-driver</artifactId>
