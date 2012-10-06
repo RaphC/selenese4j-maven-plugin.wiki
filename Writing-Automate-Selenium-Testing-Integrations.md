@@ -1,3 +1,49 @@
+
+In order to set a end to end testing integration sequence, you can build the following lifecycle :
+
+* Build your generated java test classes with selenese4j-maven-plugin
+
+    	<plugin>
+			<groupId>com.github.raphc</groupId>
+			<artifactId>selenese4j-maven-plugin</artifactId>  
+			<version>1.0</version>
+			<configuration>
+					<selenese4jConfigurationDirectory>${basedir}/src/it/resources/selenium4j/</selenese4jConfigurationDirectory>
+					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
+					<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
+					<includePluginDependencies>true</includePluginDependencies>
+					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/templates</overrideTemplatesDirectoryPath>
+			</configuration>
+			<executions>
+				<execution>
+					<id>generate-selenium-test-sources</id>
+					<phase>generate-test-sources</phase>
+					<goals>
+						<goal>transform</goal>
+					</goals>
+				</execution>
+			</executions>
+		</plugin>
+
+* Adding generated test directory to the with build-helper-maven-plugin
+
+    	<plugin>
+		<groupId>org.codehaus.mojo</groupId>
+		<artifactId>build-helper-maven-plugin</artifactId>
+		<version>1.7</version>
+		<executions>
+		        <execution>
+		            <phase>generate-test-sources</phase>
+		            <goals><goal>add-test-source</goal></goals>
+		            <configuration>
+		                <sources>
+		                    <source>${basedir}/target/generated-it-java</source>
+		                </sources>
+		            </configuration>
+		        </execution>
+		    </executions>
+		</plugin>
+
 pom.xml
 
 
