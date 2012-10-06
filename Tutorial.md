@@ -213,7 +213,7 @@ In order to set a end to end testing integration sequence, you can build the fol
 					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
 					<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
 					<includePluginDependencies>true</includePluginDependencies>
-					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/slimpay-templates</overrideTemplatesDirectoryPath>
+					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/templates</overrideTemplatesDirectoryPath>
 			</configuration>
 			<executions>
 				<execution>
