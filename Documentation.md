@@ -8,10 +8,13 @@ The generated Java source file could then executed by the surefire or failsafe p
 Here are the parameters which can be valued to 
 
 ###  selenese4jConfigurationDirectory
-Defines the directory where the selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/)
+**Requirement** : Mandatoryy.<br/>
+**Description** : Defines the directory where the global selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/). No global configuration is used (coming soon) but the file has to exists even if it is empty.
+**Parameter name** : selenese4jConfigurationDirectory
 
 ###  scenariiRootDirectory
-Defines the directory where the html selenium scenarii are located.
+**Requirement** : Mandatory.<br/>
+**Description** : Defines the directory where the html selenium scenarii are located.
  (e.g : ${basedir}/src/it/resources/selenium)
 
 ###  testSourceGenerationDirectoryPath
