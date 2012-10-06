@@ -19,13 +19,13 @@ This section describes how to set up selenese4j-maven-plugin.
 				</configuration>
 			</plugin>
 		</plugins>
-	</build>
+	    </build>
  
-       * selenese4jConfigurationDirectory : The plugin extra configuration directory.<br/>
-       * scenariiRootDirectory : Path where your scenarii are stored.<br/>
-       * testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
-       * overrideTemplatesDirectoryPath : the directory where customized templates are stored.<br />
-  
+      * selenese4jConfigurationDirectory : The plugin extra configuration directory.<br/>
+      * scenariiRootDirectory : Path where your scenarii are stored.<br/>
+      * testSourceGenerationDirectoryPath : the generated path where Junit classes will be written.<br/>
+      * overrideTemplatesDirectoryPath : the directory where customized templates are stored.<br />
+ 
  The compilation of the java source created by this plugin requires the following dependencies
 	    	
     		<dependencies>
