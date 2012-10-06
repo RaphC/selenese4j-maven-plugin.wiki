@@ -5,10 +5,23 @@ The generated Java source file could then executed by the surefire or failsafe p
 
 ## Plugin configuration
 
-* selenese4jConfigurationDirectory : Defines the directory where the selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/)
-* scenariiRootDirectory : Defines the directory where all of the html selenium scenarii are located. (e.g : ${basedir}/src/it/resources/selenium)
-* testSourceGenerationDirectoryPath : ${basedir}/target/generated-it-java
-* overrideTemplatesDirectoryPath : file:${basedir}/src/it/resources/selenium4j/slimpay-templates
+Here are the parameters which can be valued to 
+
+###  selenese4jConfigurationDirectory
+Defines the directory where the selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/)
+
+###  scenariiRootDirectory
+Defines the directory where the html selenium scenarii are located.
+ (e.g : ${basedir}/src/it/resources/selenium)
+
+###  testSourceGenerationDirectoryPath
+This parameter is optional. The default value is ${basedir}/target/generated-it-java.
+
+(e.g : /tmp/generated-sources)
+  
+###  overrideTemplatesDirectoryPath
+
+ : file:${basedir}/src/it/resources/selenium4j/slimpay-templates
 
 
 
