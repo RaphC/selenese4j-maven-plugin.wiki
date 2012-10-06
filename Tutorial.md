@@ -132,6 +132,7 @@ The compilation of the java source created by this plugin requires the following
     	<table id="suiteTable" cellpadding="1" cellspacing="1" border="1" class="selenium"><tbody>
     	<tr><td><b>Test Suite</b></td></tr>
     	<tr><td><a href="./myhtml-selenium-scenario.html">MySeleniumTestCase</a></td></tr>
+    	<tr><td><a href="./other-selenium-scenario.html">OtherSeleniumTestCase</a></td></tr>
     	</tbody></table>
     	</body>
     	</html>
@@ -206,6 +207,7 @@ The generated Java test classe `OrderTestSuite.java` looks like :
     	import org.junit.runners.Suite.SuiteClasses;
     	
     	import org.mycompany.myproject.selenese4j.unit.test.myproject.MySeleniumTestCase;
+    	import org.mycompany.myproject.selenese4j.unit.test.myproject.OtherSeleniumTestCase;
     	
     	/**
     	 * @author Raphael
@@ -213,7 +215,8 @@ The generated Java test classe `OrderTestSuite.java` looks like :
     	 */
     	@RunWith(Suite.class)
     	@SuiteClasses({
-    	 org.mycompany.myproject.selenese4j.unit.test.myproject.MySeleniumTestCase.class
+    	 org.mycompany.myproject.selenese4j.unit.test.myproject.MySeleniumTestCase.class,
+    	 org.mycompany.myproject.selenese4j.unit.test.myproject.OtherSeleniumTestCase.class
     	})
     	public class OrderedTestSuite {}
     	
