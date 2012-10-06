@@ -105,7 +105,7 @@ The compilation of the java source created by this plugin requires the following
 	    	form.loginText=To access your session, please log in.
 	    	other.msg.text=I am anoter text message
 
-NB : To specify a `messages.properties` for a particular Locale, you just have to add the Locale value as a prefix (e.g : messages_fr.properties). If no locale are defined in the selenese4j.properties the default `messages.properties` will be used to convert i18n tokens.
+  NB : To specify a `messages.properties` for a particular Locale, you just have to add the Locale value as a prefix (e.g : messages_fr.properties). If no locale are defined in the selenese4j.properties the default `messages.properties` will be used to convert i18n tokens.
 
   	
 
