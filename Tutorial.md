@@ -122,7 +122,7 @@ The generated Java test classe `MySeleniumTestCase.java` looks like :
     
 	    	
 
-    	package org.mycompany.myproject.selenese4j.unit.test.myscenario.myscenario;
+    	package org.mycompany.myproject.selenese4j.unit.test.**myproject**;
     	
     	import java.io.BufferedReader;
     	import java.io.File;
