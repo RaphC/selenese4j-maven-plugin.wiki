@@ -155,3 +155,5 @@ To inject a java instruction
 		{@snippet:java System.out.println('Hello World'); @snippet}
 
 ### Writing java snippet into scenario
+
+Enabled only in  targets and values cells
