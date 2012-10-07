@@ -31,25 +31,24 @@ Here are the parameters which can be valued to
 
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
-
 	    	
     	
 		# scenario generation disabled list. If empty, all of the scenario file will be transformed
 		scenarii.generation.disabled=
 		
-		# fournit la locale dans laquelle seront traduites les cles de type ${messages.xxxxxxx} definies dans les scenario html
+		# The locale used for the messages transformation. All ${messages.xxxxxxx} token will be replaced by the matched values in html scenario.
 		# default en_GB
 		i18n.messages.locale=fr_FR
 		
 		#Base java source package
 		basedTestsSourcesPackage=com.github.raphc.tests
 		
-		# cle de template velocity
+		# keys defined in the velocity templates
 		template.global.seleniumServerHost=localhost
 		template.global.seleniumServerPort=4400
 		template.global.browserDrivers=*firefox
 
-		# clé de template de portée globale
+		# keys defined in the velocity templates which have a global scope (applied to all generation).
 		# Prennent la forme ${template.global.xxxxxxx}
 		template.global.token3=my_token3_value
 		
