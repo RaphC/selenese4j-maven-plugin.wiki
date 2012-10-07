@@ -8,24 +8,24 @@ The generated Java source file could then executed by the surefire or failsafe p
 Here are the parameters which can be valued to 
 
 ###  selenese4jConfigurationDirectory
-**Requirement** : Mandatoryy.<br/>
-**Description** : Defines the directory where the global selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/). No global configuration is used (coming soon) but the file has to exists even if it is empty.
+**Requirement** : Mandatory.<br/>
+**Description** : Defines the directory where the global selenese4j.properties file is located. (e.g : ${basedir}/src/it/resources/selenium4j/). No global configuration is used (coming soon) but the file has to exists even if it is empty.<br/>
 **Parameter name** : selenese4jConfigurationDirectory
 
 ###  scenariiRootDirectory
 **Requirement** : Mandatory.<br/>
-**Description** : Defines the directory where the html selenium scenarii are located.
- (e.g : ${basedir}/src/it/resources/selenium)
+**Description** : Defines the directory where the html selenium scenarii are located. (e.g : ${basedir}/src/it/resources/selenium).<br/>
+**Parameter name** : scenariiRootDirectory
 
 ###  testSourceGenerationDirectoryPath
-This parameter is optional. The default value is ${basedir}/target/generated-it-java.
-
-(e.g : /tmp/generated-sources)
+**Requirement** : Optional.<br/>
+**Description** : Defines the directory where the java source files will be generated. The default value is ${basedir}/target/generated-it-java. (e.g : /tmp/generated-sources).<br/>
+**Parameter name** : testSourceGenerationDirectoryPath
   
 ###  overrideTemplatesDirectoryPath
-
- : file:${basedir}/src/it/resources/selenium4j/slimpay-templates
-
+**Requirement** : Optional.<br/>
+**Description** : Defines the directory where your templates are located if you want to customize generation. The value has to follow the syntax `<prefix>:</path/to/dir>`. (e.g  : file:${basedir}/src/it/resources/selenium4j/your-templates).<br/>
+**Parameter name** : overrideTemplatesDirectoryPath
 
 
 ## Generation configuration
