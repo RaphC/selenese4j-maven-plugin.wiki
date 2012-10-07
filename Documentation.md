@@ -126,13 +126,21 @@ Here is an sample :
 		i18n.messages.locale=fr_FR
 
 ### Adding messages sources
-If the `i18n.messages.locale` is not set, the transformer will used the en_GB locale. The plugin will try to bind the `${messages.xxxxx}` from the default messages file `messages.properties` located into the `scenariiRootDirectory`
+If the `i18n.messages.locale` is not set, the transformer will used the en_GB locale.<br/>
+If no `messages_en.properties` is found under the `scenariiRootDirectory`, the plugin will try to bind the `${messages.xxxxx}` from the default messages file `messages.properties`.<br/>
 
-
-
-The transformer after getting the locale to use, will looks up into the `scenariiRootDirectory` a messages_XX.properties
+If you want to generate java source file in swedish language, 
+1. Set the i18n.messages.locale=sv_SE to selenese4j.properties.<br/>
+2. Add/Create the file `messages_sv.properties` under the `scenariiRootDirectory` or the `messages.properties` if no others languages are supported.<br/> 
 
 ### Referencing message key into scenario
+
+		<tr>
+			<td>type</td>
+			<td>name=file</td>
+			<td>${messages.my.title}</td>
+		</tr>
+
 ### Handling message value tokenized
 
 
