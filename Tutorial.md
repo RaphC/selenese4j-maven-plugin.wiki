@@ -31,10 +31,12 @@ This section describes how to set up selenese4j-maven-plugin.
     		<dependency>
 		   <groupId>log4j</groupId>
 		   <artifactId>log4j</artifactId>
+		    <version>1.2.14</version>
 		</dependency>
 		<dependency>
 		    <groupId>junit</groupId>
 		    <artifactId>junit</artifactId>
+		    <version>4.10</version>
 		</dependency>
 		<dependency>
 			<groupId>commons-io</groupId>
