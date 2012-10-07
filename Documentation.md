@@ -126,7 +126,11 @@ Here is an sample :
 		i18n.messages.locale=fr_FR
 
 ### Adding messages sources
+If the `i18n.messages.locale` is not set, the transformer will used the en_GB locale. The plugin will try to bind the `${messages.xxxxx}` from the default messages file `messages.properties` located into the `scenariiRootDirectory`
 
+
+
+The transformer after getting the locale to use, will looks up into the `scenariiRootDirectory` a messages_XX.properties
 
 ### Referencing message key into scenario
 ### Handling message value tokenized
