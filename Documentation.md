@@ -52,24 +52,22 @@ The customization of generation is defined in the `selenese4j.properties` file
 		# Prennent la forme ${template.global.xxxxxxx}
 		template.global.token3=my_token3_value
 		
-		# clé de substitution html. 
-		# Prennent la forme ${substitute.YYYYYY.xxxxxxx}
-		# YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
-		# token à manipuler dans la source html du scenario selenium
-		substitute.XXXXTestCase.token2=my_token2_value
-		
-		# clé de template active par le scénario XXXXTestCase (dans le cas où il existe un template personnalisé). 
-		# Prennent la forme ${template.YYYYYY.xxxxxxx}
-		# YYYYYY correspond au nom de la source Java générée (nom du fichier html + TestCase)
+		# active keys defined in the velocity templates which have a scenario scope (only applied to the XXXXTestCase scenario. 
+		# Syntax : ${template.YYYYYY.xxxxxxx}
+		# YYYYYY matches the generated java source file (html filename + TestCase prefix)
 		template.XXXXTestCase.token1=my_token1_value
-
+				
+		# substitution keys defined in the scenario file. 
+		# Syntax : ${substitute.YYYYYY.xxxxxxx}
+		# YYYYYY matches the generated java source file (html filename + TestCase prefix)
+		substitute.XXXXTestCase.token2=my_token2_value
 		
 ## Customizing generation 
 You can customized source generation by writing your own Velocity templates. The customized templates can be provided through an external directory or through a jar file added to the classpath
 
 ### External directory reference
 In order to process generation with external velocity template you have to :<br />
-1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'file:' prefix (e.g : file:${basedir}/P:/TMP/selenium4j/slimpay-templates)<br />
+1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'file:' prefix (e.g : file:${basedir}/P:/TMP/selenium4j/your-templates)<br />
 2. Locates The customized templates under this directory and name them :<br />
 * junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation<br />
 * junit-selenium-test-class.vm for `XXXXTestCase.java` file generation<br />
@@ -77,7 +75,11 @@ In order to process generation with external velocity template you have to :<br 
 If the `overrideTemplatesDirectoryPath` is defined but no templates with the previous name are found, the default templates will be used.
 
 ### Classpath reference
-TODO
+It is also possible to use a velocity template stored in a jar/zip file. This jar/zip file must add to the classpath. To point to this template instead of the default one you have to :
+ 1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'class:' prefix (e.g : class:/com/github/resources/templates)<br />
+2. Add the jar/zip file to the classpath. The customized templates have to be named :<br />
+* junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation<br />
+* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation<br />
 
 ## Scenario variabilisation
 ### The substitute keys
