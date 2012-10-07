@@ -75,7 +75,7 @@ In order to process generation with external velocity template you have to :<br 
 If the `overrideTemplatesDirectoryPath` is defined but no templates with the previous name are found, the default templates will be used.
 
 ### Classpath reference
-It is also possible to use a velocity template stored in a jar/zip file. This jar/zip file must be added to the classpath. To point to this template instead of the default one you have to :
+It is also possible to use a velocity template stored in a jar/zip file. This jar/zip file must be added to the classpath. To point to this template instead of the default one you have to :<br/>
 1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'class:' prefix (e.g : class:/com/github/resources/templates)<br />
 2. Add the jar/zip file to the classpath. The customized templates have to be named :<br />
 * junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation<br />
