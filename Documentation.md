@@ -120,7 +120,7 @@ The selense4j-maven-plugin offers the possibility to adapt generation result (an
 ### Defining locale
 To override the default Locale which will be used to generate Junit tests classes, you can set the `i18n.messages.locale`
 
-Here is an sample :
+Here is a sample :
 
 		# default en_GB
 		i18n.messages.locale=fr_FR
@@ -135,14 +135,21 @@ If you want to generate java source file in swedish language,
 
 ### Referencing message key into scenario
 
+In html scenario
+
 		<tr>
 			<td>type</td>
 			<td>name=file</td>
 			<td>${messages.my.title}</td>
 		</tr>
 
-### Handling message value tokenized
+In the messages_fr.properties
+
+		my.title=Mon titre
+
 
 
 ## Inject java snippet
+
+
 ### Writing java snippet into scenario
