@@ -49,7 +49,7 @@ The customization of generation is defined in the `selenese4j.properties` file
 		template.global.browserDrivers=*firefox
 
 		# keys defined in the velocity templates which have a global scope (applied to all generation).
-		# Prennent la forme ${template.global.xxxxxxx}
+		# Syntax : ${template.global.xxxxxxx}
 		template.global.token3=my_token3_value
 		
 		# active keys defined in the velocity templates which have a scenario scope (only applied to the XXXXTestCase scenario. 
@@ -83,9 +83,9 @@ It is also possible to use a velocity template stored in a jar/zip file. This ja
 
 ## Scenario variabilisation
 ### The substitute keys
-It is possible to replace or add any keys into your html selenium scenario. This feature offers a way to modify scenario content generation between to different configurations without modifying the html file.
+It is possible to replace or add any keys into your html selenium scenario. This feature offers a way to modify scenario content generation between to different configurations without modifying the html file themselves.
 
-To perform this, you just have to put your token `my.token.to.use` into yout html file :
+To perform this, you just have to put your token `my.token.to.use` into your html file :
 
 	    	
     	
@@ -114,8 +114,20 @@ And to add the following key `substitute.XXXXTestCase.my.token.to.use` into your
 
 
 ## Scenario Internationalisation 
+Most of time, when your write a selenium html scenario, the elements are statics (values, targets, asserts). So an html scenario can be runned only in a unique environment. The result of the execution depends on the browser, the platform language. If you want to run the scenarios in anoter context, it should be failed especially if you can't control platform language.<br/>
+The selense4j-maven-plugin offers the possibility to adapt generation result (and then the testing execution) to a locale which can be defined in the selenese4j.properties.
+
 ### Defining locale
+To override the default Locale which will be used to generate Junit tests classes, you can set the `i18n.messages.locale`
+
+Here is an sample :
+
+		# default en_GB
+		i18n.messages.locale=fr_FR
+
 ### Adding messages sources
+
+
 ### Referencing message key into scenario
 ### Handling message value tokenized
 
