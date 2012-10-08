@@ -149,11 +149,24 @@ In the messages_fr.properties
 
 
 
-## Inject java snippet
-To inject a java instruction 
+## Inject java snippet into your html file
+To inject a java instruction into your html scenario, you can used the `@snippet:java` command :
 
-		{@snippet:java System.out.println('Hello World'); @snippet}
+		<tr>
+			<td>{@snippet:java System.out.println('Hello World'); @snippet}</td>
+			<td></td>
+			<td></td>
+		</tr>
 
-### Writing java snippet into scenario
+NB : This command is only supported on action cell (the first `td` tag in the current `tr` tag) 
 
-Enabled only in  targets and values cells
+
+## Used pre-defined variable into your html file
+The plugin ( since 1.1 version) will provide pre-defined variable to enhance scenario soupless. The pre-defined variables are identified by the prefix `@variable:`.<br/>
+Here is the list below :
+
+<br/>
+
+* now : the current date at system locale
+
+
