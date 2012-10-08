@@ -129,7 +129,7 @@ Here is a sample :
 If the `i18n.messages.locale` is not set, the transformer will used the en_GB locale.<br/>
 If no `messages_en.properties` is found under the `scenariiRootDirectory`, the plugin will try to bind the `${messages.xxxxx}` from the default messages file `messages.properties`.<br/>
 
-If you want to generate java source file in swedish language, 
+If you want to generate java source file in swedish language,<br/> 
 1. Set the i18n.messages.locale=sv_SE to selenese4j.properties.<br/>
 2. Add/Create the file `messages_sv.properties` under the `scenariiRootDirectory` or the `messages.properties` if no others languages are supported.<br/> 
 
