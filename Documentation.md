@@ -150,7 +150,7 @@ In the messages_fr.properties
 
 
 ## Inject java snippet into your html file
-To inject a java instruction into your html scenario, you can used the `@snippet:java` command :
+To inject a java instruction into your html scenario, you can use the `@snippet:java` command :
 
 		<tr>
 			<td>{@snippet:java System.out.println('Hello World'); @snippet}</td>
