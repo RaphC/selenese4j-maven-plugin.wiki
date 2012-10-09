@@ -164,7 +164,7 @@ NB : This command is only supported on action cell (the first `td` tag in the cu
 ## Used pre-defined functions into your html file
 The plugin ( since 1.1 version) will provide pre-defined functions to make more flexible the scenarii. The pre-defined functions are identified by the prefix `@function:`.<br/>
 Each function renders a String value wich will replace the `{@function:xxxx(yyy)}` token in the Junit test classes.<br/>
-The generated value are up-to-date on generation time. For instance if you use the `now()` function. The generated value will match the current date at the generation time.<br/>
+The generated value are up-to-date on generation time. For instance if you use the `now()` function, the generated value will match the current date at the generation time.<br/>
 
 Here is the list below :
 
