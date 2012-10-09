@@ -1,3 +1,7 @@
+## Release 1.2 (October 10, 2012)
+* [SLN4J#1] Fixed complete erasure of value and target when pre-defined function processor works
+* Added dateadd(day,locale,format) function
+
 ## Release 1.1 (October 9, 2012)
 * Removed @author tag from default velocity template
 * Added pre-defined functions features
