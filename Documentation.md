@@ -167,6 +167,5 @@ Here is the list below :
 
 <br/>
 
-* now() : the current date with system locale format
+* now() : the current date with the default format ISO_DATE_FORMAT (yyyy-MM-dd)
 * now('dd/MM/yyyy') : the current date with the format given in parameters (see Date format)
-
