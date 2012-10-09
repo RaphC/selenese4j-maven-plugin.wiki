@@ -172,4 +172,4 @@ Here is the list below :
 * now('dd/MM/yyyy') : the current date with the format given in parameters (see Date format)
 * now('en_GB','dd/MM/yyyy') : the current date with the format and locale given in parameters  (see Date format and Locale javadoc)
 
-NB : If you  hava a comma in argument content, Add '\' before like "'Joe\, my best friend'"
+NB : If you  have a `'` in argument content, Add '\' before like "'Joe, \'my best friend\''"
