@@ -161,12 +161,12 @@ To inject a java instruction into your html scenario, you can used the `@snippet
 NB : This command is only supported on action cell (the first `td` tag in the current `tr` tag) 
 
 
-## Used pre-defined variable into your html file
-The plugin ( since 1.1 version) will provide pre-defined variable to enhance scenario soupless. The pre-defined variables are identified by the prefix `@variable:`.<br/>
+## Used pre-defined functions into your html file
+The plugin ( since 1.1 version) will provide pre-defined variable to enhance scenario soupless. The pre-defined variables are identified by the prefix `@function:`.<br/>
 Here is the list below :
 
 <br/>
 
-* now : the current date at system locale
-
+* now() : the current date with system locale format
+* now('dd/MM/yyyy') : the current date with the format given in parameters (see Date format)
 
