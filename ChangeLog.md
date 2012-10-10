@@ -1,4 +1,8 @@
-## Release 1.2 (October 10, 2012)
+## Release 1.3 (October 10, 2012)
+* Added pre-defined functions loading extension policy
+* Extracted API to selenese4j-maven-plugin-api lib
+
+## Release 1.2 (October 9, 2012)
 * [SLN4J#1] Fixed complete erasure of value and target when pre-defined function processor works
 * Added dateadd(day,locale,format) function
 
