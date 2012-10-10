@@ -162,7 +162,7 @@ NB : This command is only supported on action cell (the first `td` tag in the cu
 
 
 ## Used pre-defined functions into your html file
-The plugin ( since 1.1 version) provides pre-defined functions to make more flexible the scenarii. The pre-defined functions are identified by the prefix `@function:`.<br/>
+The plugin ( since 1.1 version) provides pre-defined functions to make the scenarii write more flexible. The pre-defined functions are identified by the prefix `@function:`.<br/>
 Each function renders a String value wich will replace the `{@function:xxxx(yyy)}` token in the Junit test classes.<br/>
 The generated value are up-to-date on generation time. For instance if you use the `now()` function, the generated value will match the current date at the generation time.<br/>
 
@@ -264,4 +264,3 @@ You can add your own pre-defined fucntion if your have particular requirements o
 5. You will get the following Java instruction
 
 		Assert.assertTrue("My null function will display null",selenium.isTextPresent("My null function will display null"));
-
