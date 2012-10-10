@@ -171,6 +171,7 @@ Here is the list below :
 * now() : the current date with the default format ISO_DATE_FORMAT (yyyy-MM-dd)
 * now('dd/MM/yyyy') : the current date with the format given in parameters (see Date format)
 * now('en_GB','dd/MM/yyyy') : the current date with the format and locale given in parameters  (see Date format and Locale javadoc)
+* dateadd('4','en_GB','dd/MM/yyyy') : the next 4 day with the format and locale given in parameters  (see Date format and Locale javadoc)
 
 NB : If you  have a `'` in argument content, Add '\' before like "'Joe, \'my best friend\''" (not supported yet)
 
