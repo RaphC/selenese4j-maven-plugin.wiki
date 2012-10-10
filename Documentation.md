@@ -176,7 +176,7 @@ Here is the list below :
 NB : If you  have a `'` in argument content, Add '\' before like "'Joe, \'my best friend\''" (not supported yet)
 
 ## Extend pre-defined functions
-You can add your own pre-defined fucntion if your have particular requirements or conversion
+You can add your own pre-defined functions if you have some particular requirements or conversions
 
 1. Create your library with your functions. You will have to add selenese4j-maven-plugin-api dependency to your artifact.
 
