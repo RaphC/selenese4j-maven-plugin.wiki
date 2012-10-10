@@ -177,7 +177,17 @@ NB : If you  have a `'` in argument content, Add '\' before like "'Joe, \'my bes
 ## Extend pre-defined functions
 You can add your own pre-defined fucntion if your have particular requirements or conversion
 
-Create a Java class which extends  AbstractPreDefinedFunction
+1. Create your library with your functions. You will have to add selenese4j-maven-plugin-api dependency to your artifact.
+
+		<dependencies>
+		   <dependency>
+		       <groupId>com.github.raphc</groupId>
+		       <artifactId>selenese4j-maven-plugin-api</artifactId>  
+		       <version>1.0</version>
+		   </dependency>
+		</dependencies>
+
+2. Create your function (e.g NullFunction). The corresponding Java class have to extends  AbstractPreDefinedFunction
 
 		/**
 		 * 
@@ -213,5 +223,32 @@ Create a Java class which extends  AbstractPreDefinedFunction
 		
 		}
 
+3. Add your lib as the plugin dependency
 
-
+			<plugin>
+				<groupId>com.github.raphc</groupId>
+				<artifactId>selenese4j-maven-plugin</artifactId>  
+				<version>1.3-SNAPSHOT</version>
+				<configuration>
+					<selenese4jConfigurationDirectory>${basedir}/src/it/resources/selenium4j/</selenese4jConfigurationDirectory>
+					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
+					<testSourceGenerationDirectoryPath>${basedir}/target/generated-it-java</testSourceGenerationDirectoryPath>
+					<overrideTemplatesDirectoryPath>file:${basedir}/src/it/resources/selenium4j/slimpay-templates</overrideTemplatesDirectoryPath>
+				</configuration>
+				<executions>
+					<execution>
+						<id>generate-selenium-test-sources</id>
+						<phase>generate-test-sources</phase>
+						<goals>
+							<goal>transform</goal>
+						</goals>
+					</execution>
+				</executions>
+				<dependencies>
+					<dependency>
+					  <groupId>fr.slimpay.it</groupId>
+					  <artifactId>slmp-it-selenese4j-functions-lib</artifactId>
+					  <version>1.0-SNAPSHOT</version>
+				  </dependency>
+				</dependencies>
+			</plugin>
