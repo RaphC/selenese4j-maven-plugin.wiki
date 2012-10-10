@@ -7,5 +7,5 @@
 * Added pre-defined functions features
 * Added now(), now(format) and now(locale,format) functions
 
-## Release 1.0
+## Release 1.0 (October 4, 2012)
 Initial release
