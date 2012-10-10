@@ -173,3 +173,45 @@ Here is the list below :
 * now('en_GB','dd/MM/yyyy') : the current date with the format and locale given in parameters  (see Date format and Locale javadoc)
 
 NB : If you  have a `'` in argument content, Add '\' before like "'Joe, \'my best friend\''" (not supported yet)
+
+## Extend pre-defined functions
+You can add your own pre-defined fucntion if your have particular requirements or conversion
+
+Create a Java class which extends  AbstractPreDefinedFunction
+
+		/**
+		 * 
+		 */
+		package com.github.test;
+		
+		import com.github.raphc.maven.plugins.selenese4j.functions.AbstractPreDefinedFunction;
+		import com.github.raphc.maven.plugins.selenese4j.functions.NotMatchedException;
+		
+		/**
+		 * 
+		 *
+		 */
+		public class NullFunction extends AbstractPreDefinedFunction {
+		
+			public NullFunction(){
+				this.functionName = "null";
+				this.functionArgsNumber = 0;
+			}
+			
+			/*
+			 * (non-Javadoc)
+			 * @see 		com.github.raphc.maven.plugins.selenese4j.functions.PreDefinedFunction#replaceByValue(java.lang.String)
+			 */
+			public String replaceByValue(String token) throws NotMatchedException {
+				if(!matches(token)){
+					throw new RuntimeException("this instruction ["+token+"] doesn't 		match LocaleAndFormatWorkingDateAdd function");
+				}
+				
+				return "null";
+			}
+			
+		
+		}
+
+
+
