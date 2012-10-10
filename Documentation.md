@@ -252,3 +252,11 @@ You can add your own pre-defined fucntion if your have particular requirements o
 				  </dependency>
 				</dependencies>
 			</plugin>
+
+4. Finally, use your functions into your html scenario
+
+		<tr>
+			<td>assertTextPresent</td>
+			<td>My null function will display {@function:null()}</td>
+			<td>true</td>
+		</tr>	
