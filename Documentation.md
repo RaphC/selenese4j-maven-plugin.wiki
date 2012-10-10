@@ -260,3 +260,8 @@ You can add your own pre-defined fucntion if your have particular requirements o
 			<td>My null function will display {@function:null()}</td>
 			<td>true</td>
 		</tr>	
+
+5. You will get the following Java instruction
+
+		Assert.assertTrue("My null function will display null",selenium.isTextPresent("My null function will display null"));
+
