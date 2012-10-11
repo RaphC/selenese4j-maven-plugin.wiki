@@ -147,6 +147,20 @@ In the messages_fr.properties
 
 		my.title=Mon titre
 
+### Referencing a tokenized message key into scenario
+
+In html scenario
+
+		<tr>
+			<td>type</td>
+			<td>name=file</td>
+			<td>${messages.my.message.with.tokens}["toto","7"]</td>
+		</tr>
+
+In the messages_fr.properties
+
+		my.message.with.tokens=Mon chien s'appelle {0} et possède {1} pattes
+
 
 
 ## Inject java snippet into your html file
