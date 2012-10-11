@@ -1,3 +1,6 @@
+## Release 1.4 (October 11, 2012)
+* [SLN4J#2] Fixed wrong generation with XXXXNotPresent command
+ 
 ## Release 1.3 (October 10, 2012)
 * Added pre-defined functions loading extension policy
 * Extracted API to selenese4j-maven-plugin-api lib 1.0
