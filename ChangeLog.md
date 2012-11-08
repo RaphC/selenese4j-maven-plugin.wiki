@@ -1,6 +1,6 @@
-
 ## Release 1.7 (November 7, 2012)
 * [SLN4J#9] Use of selenese4j function mishandled in tokenzed labels
+* Updated plugin configuration for unit tests
 
 ## Release 1.4 (October 11, 2012)
 * [SLN4J#2] Fixed wrong generation with XXXXNotPresent command
