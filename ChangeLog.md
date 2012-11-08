@@ -1,4 +1,4 @@
-## Release 1.7 (November 7, 2012)
+## Release 1.5 (November 7, 2012)
 * [SLN4J#9] Use of selenese4j function mishandled in tokenzed labels
 * Updated plugin configuration for unit tests
 
