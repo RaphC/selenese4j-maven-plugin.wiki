@@ -261,9 +261,9 @@ You can add your own pre-defined functions if you have some particular requireme
 				</executions>
 				<dependencies>
 					<dependency>
-					  <groupId>fr.slimpay.it</groupId>
-					  <artifactId>slmp-it-selenese4j-functions-lib</artifactId>
-					  <version>1.0-SNAPSHOT</version>
+					  <groupId>org.mycompany.myproject</groupId>
+					  <artifactId>selenese4j-functions-lib</artifactId>
+					  <version>1.0</version>
 				  </dependency>
 				</dependencies>
 			</plugin>
