@@ -44,7 +44,7 @@ So you want to test google site and github site will you follow the below direct
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suite.html<br/>
 <br/>
 
-WARN : The context directory has to
+**WARN** : The context directory name has to be made up of only lowercase letters and numbers
 
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
