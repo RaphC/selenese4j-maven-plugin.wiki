@@ -33,7 +33,7 @@ You can generate different tests classes for differents SUT (System Under Test) 
 
 So you want to test google site and github site will you follow the below directories organisation :
 
-/<scenariiRootDirectory> (e.g ${basedir}/src/it/resources/selenium)<br/>
+/${basedir}/src/it/resources/selenium/ (e.g scenariiRootDirectory) <br/>
 &nbsp;&nbsp;&nbsp;/google/<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;....<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selenese4j.properties<br/>
@@ -43,6 +43,8 @@ So you want to test google site and github site will you follow the below direct
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selenese4j.properties<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suite.html<br/>
 <br/>
+
+WARN : The context directory has to
 
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
