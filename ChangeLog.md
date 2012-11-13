@@ -1,3 +1,7 @@
+## Release 1.5 (November 13, 2012)
+* [SLN4J#12] Added control on the basedTestsSourcesPackage property value and on the directory name which stored the html files
+* [SLN4J#10] The plugin ignores the unmapped elements found in the html files
+
 ## Release 1.5 (November 7, 2012)
 * [SLN4J#9] Use of selenese4j function mishandled in tokenzed labels
 * Updated plugin configuration for unit tests
