@@ -28,6 +28,21 @@ Here are the parameters which can be valued to
 **Description** : Defines the directory where your templates are located if you want to customize generation. The value has to follow the syntax `<prefix>:</path/to/dir>`. (e.g  : file:${basedir}/src/it/resources/selenium4j/your-templates).<br/>
 **Parameter name** : overrideTemplatesDirectoryPath
 
+## The context directory
+You can generate different tests classes for differents SUT (System Under Test) we simply called site to test. Each configuration will be stored in an isolated directory created under root directory.<br/>
+
+So you want to test google site and github site will you follow the below directories organisation :
+
+/<scenariiRootDirectory> (e.g ${basedir}/src/it/resources/selenium)<br/>
+&nbsp;&nbsp;&nbsp;/google/<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;....<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selenese4j.properties<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suite.html<br/>
+&nbsp;&nbsp;&nbsp;/github/<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;....<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selenese4j.properties<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suite.html<br/>
+<br/>
 
 ## Generation configuration
 The customization of generation is defined in the `selenese4j.properties` file
