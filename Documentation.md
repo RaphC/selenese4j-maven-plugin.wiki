@@ -40,7 +40,7 @@ The customization of generation is defined in the `selenese4j.properties` file
 		# default en_GB
 		i18n.messages.locale=fr_FR
 		
-		#Base java source package
+		#Base java source package (only lowercase letters, numbers and '.' char are accepted)
 		basedTestsSourcesPackage=com.github.raphc.tests
 		
 		# keys defined in the velocity templates
