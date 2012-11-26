@@ -1,7 +1,7 @@
 ## Release 1.7 (November 26, 2012)
-* [SLN4J#14]
-* [SLN4J#13] 
-* [SLN4J#11] 
+* [SLN4J#14] Normalized java test class names from the html file names.
+* [SLN4J#13] Fixed wrong 'pause' command conversion. 
+* [SLN4J#11] Removed the final comma from the tests classes declaration in @SuiteClasses annotation.  
 
 ## Release 1.6 (November 13, 2012)
 * [SLN4J#12] Added control on the basedTestsSourcesPackage property value and on the directory name which stored the html files
