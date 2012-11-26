@@ -1,3 +1,8 @@
+## Release 1.7 (November 26, 2012)
+* [SLN4J#14]
+* [SLN4J#13] 
+* [SLN4J#11] 
+
 ## Release 1.6 (November 13, 2012)
 * [SLN4J#12] Added control on the basedTestsSourcesPackage property value and on the directory name which stored the html files
 * [SLN4J#10] The plugin ignores the unmapped elements found in the html files
