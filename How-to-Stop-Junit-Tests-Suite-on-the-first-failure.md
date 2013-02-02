@@ -8,6 +8,7 @@ In the context of integration tests where we want to check a complex flow, a tes
 We're using three Junit components in order to stop JUnit on the first failure :
 
 * RunListener : listen any failure event
+* RunNotifier : triggers the junit execution stop by the _pleaseStop()_ method invocation.
 
     	/**
     	* 
@@ -45,7 +46,6 @@ We're using three Junit components in order to stop JUnit on the first failure :
     	}
 
 
-* RunNotifier : triggers the junit execution stop by the _pleaseStop()_ method invocation.
 
 * RunWith sur la Suite : Defines the JUnit runner used by the framework to process execution. 
 
