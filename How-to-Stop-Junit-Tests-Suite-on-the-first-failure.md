@@ -9,9 +9,7 @@ We're using three Junit components in order to stop JUnit on the first failure :
 
 * RunListener : listen any failure event
 
-{{{
-
-/**
+    	/**
 * 
 */
 package com.github.it.test.runner.notification;
@@ -45,14 +43,13 @@ public class FailFastListener extends RunListener {
                 this.runNotifier.pleaseStop();
         }
 }
-}}}
+
 
 * RunNotifier : triggers the junit execution stop by the _pleaseStop()_ method invocation.
 
 * RunWith sur la Suite : Defines the JUnit runner used by the framework to process execution. 
 
-{{{
-/**
+    	/**
 * 
 */
 package com.github.it.test.runners;
@@ -96,12 +93,9 @@ public class StopOnFirstFailureSuite extends Suite {
         }
 }
 
-}}}
-
 * Suite : Our suite class from which manages tests case execution flow 
 
-{{{
-/**
+    	/**
 * 
 */
 package com.github.it;
