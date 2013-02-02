@@ -47,7 +47,7 @@ We're using three Junit components in order to stop JUnit on the first failure :
 
 
 
-* RunWith sur la Suite : Defines the JUnit runner used by the framework to process execution. 
+* Customized Suite component : Customized JUnit runner used by the framework to process execution. 
 
     	/**
     	* 
