@@ -10,19 +10,19 @@ We're using three Junit components in order to stop JUnit on the first failure :
 * RunListener : listen any failure event
 
     	/**
-* 
-*/
-package com.github.it.test.runner.notification;
-
-import org.junit.runner.notification.Failure;
-import org.junit.runner.notification.RunListener;
-import org.junit.runner.notification.RunNotifier;
-
-/**
-* @author Raphael
-*
-*/
-public class FailFastListener extends RunListener {
+    	* 
+    	*/
+    	package com.github.it.test.runner.notification;
+    	
+    	import org.junit.runner.notification.Failure;
+    	import org.junit.runner.notification.RunListener;
+    	import org.junit.runner.notification.RunNotifier;
+    	
+    	/**
+    	* @author Raphael
+    	*
+    	*/
+    	public class FailFastListener extends RunListener {
         
         private RunNotifier runNotifier;
         
@@ -42,7 +42,7 @@ public class FailFastListener extends RunListener {
         public void testFailure(Failure failure) throws Exception {
                 this.runNotifier.pleaseStop();
         }
-}
+    	}
 
 
 * RunNotifier : triggers the junit execution stop by the _pleaseStop()_ method invocation.
@@ -50,23 +50,23 @@ public class FailFastListener extends RunListener {
 * RunWith sur la Suite : Defines the JUnit runner used by the framework to process execution. 
 
     	/**
-* 
-*/
-package com.github.it.test.runners;
-
-import org.junit.runner.notification.RunNotifier;
-import org.junit.runners.Suite;
-import org.junit.runners.Suite.SuiteClasses;
-import org.junit.runners.model.InitializationError;
-
-import com.github.it.test.runner.notification.FailFastListener;
-
-/**
-* @author Raphael
-*
-*/
-public class StopOnFirstFailureSuite extends Suite {
-
+    	* 
+    	*/
+    	package com.github.it.test.runners;
+    	
+    	import org.junit.runner.notification.RunNotifier;
+    	import org.junit.runners.Suite;
+    	import org.junit.runners.Suite.SuiteClasses;
+    	import org.junit.runners.model.InitializationError;
+    	
+    	import com.github.it.test.runner.notification.FailFastListener;
+    	
+    	/**
+    	* @author Raphael
+    	*
+    	*/
+    	public class StopOnFirstFailureSuite extends Suite {
+    	
         /**
          * 
          * @param klass
@@ -91,31 +91,30 @@ public class StopOnFirstFailureSuite extends Suite {
                 runNotifier.addListener(new FailFastListener(runNotifier));
                 super.run(runNotifier);
         }
-}
+    	}
 
-* Suite : Our suite class from which manages tests case execution flow 
+* SuiteClasses : Our suite class from which manages tests case execution flow 
 
     	/**
-* 
-*/
-package com.github.it;
-
-import org.junit.runner.RunWith;
-import org.junit.runners.Suite.SuiteClasses;
-
-import com.github.it.test.runners.StopOnFirstFailureSuite;
-
-/**
-* @author Raphael
-*
-*/
-@RunWith(StopOnFirstFailureSuite.class)
-@SuiteClasses({
-com.github.it.Simple1TestCase.class,
-com.github.it.Simple2TestCase.class,
-})
-public class SimpleTestSuite {
-
-
-}
-}}}
+    	* 
+    	*/
+    	package com.github.it;
+    	
+    	import org.junit.runner.RunWith;
+    	import org.junit.runners.Suite.SuiteClasses;
+    	
+    	import com.github.it.test.runners.StopOnFirstFailureSuite;
+    	
+    	/**
+    	* @author Raphael
+    	*
+    	*/
+    	@RunWith(StopOnFirstFailureSuite.class)
+    	@SuiteClasses({
+    	com.github.it.Simple1TestCase.class,
+    	com.github.it.Simple2TestCase.class,
+    	})
+    	public class SimpleTestSuite {
+    	
+    	
+    	}
