@@ -28,6 +28,17 @@ Here are the parameters which can be valued to
 **Description** : Defines the directory where your templates are located if you want to customize generation. The value has to follow the syntax `<prefix>:</path/to/dir>`. (e.g  : file:${basedir}/src/it/resources/selenium4j/your-templates).<br/>
 **Parameter name** : overrideTemplatesDirectoryPath
 
+
+###  includes[]
+**Requirement** : Optional.<br/>
+**Description** : Set the pattern(s) from which the suite files will be discovered in the scenarii directories. By default if no pattern is defined, the plugin lookups a 'suite.html' file.
+**Parameter name** : includes
+**Example** : To include all file containing suit into their name as a suite file, you can add the following configuration
+    	
+		<includes>
+		    <include>*suit*</include>
+		</includes>
+
 ## The context directory
 You can generate different tests classes for differents SUT (System Under Test) we simply called site to test. Each configuration will be stored in an isolated directory created under root directory.<br/>
 
