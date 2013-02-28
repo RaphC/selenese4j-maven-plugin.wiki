@@ -1,3 +1,5 @@
+## Release 1.8 (February 28, 2013)
+* [SLN4J#16] Supports multiples suite file into the same directory. The suite file can be identified by a regex value set from the maven task configuration.
 ## Release 1.7 (November 26, 2012)
 * [SLN4J#14] Normalized java test class names from the html file names.
 * [SLN4J#13] Fixed wrong 'pause' command conversion. 
