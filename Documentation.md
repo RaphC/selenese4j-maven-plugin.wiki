@@ -31,9 +31,9 @@ Here are the parameters which can be valued to
 
 ###  includes[]
 **Requirement** : Optional.<br/>
-**Description** : Set the pattern(s) from which the suite files will be discovered in the scenarii directories. By default if no pattern is defined, the plugin lookups a 'suite.html' file.
-**Parameter name** : includes
-**Example** : To include all file containing suit into their name as a suite file, you can add the following configuration
+**Description** : Set the pattern(s) from which the suite files will be discovered in the scenarii directories. By default if no pattern is defined, the plugin lookups a 'suite.html' file.<br/>
+**Parameter name** : includes.<br/>
+**Example** : To include all file containing suit into their name as a suite file, you can add the following configuration.<br/>
     	
 		<includes>
 		    <include>*suit*</include>
