@@ -9,7 +9,7 @@ In order to set a end to end testing integration sequence, you can build the fol
     	<plugin>
 			<groupId>com.github.raphc</groupId>
 			<artifactId>selenese4j-maven-plugin</artifactId>  
-			<version>1.0</version>
+			<version>1.8</version>
 			<configuration>
 					<selenese4jConfigurationDirectory>${basedir}/src/it/resources/selenium4j/</selenese4jConfigurationDirectory>
 					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
