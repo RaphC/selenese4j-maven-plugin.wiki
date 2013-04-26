@@ -39,6 +39,12 @@ Here are the parameters which can be valued to
 		    <include>*suit*</include>
 		</includes>
 
+###  outputEncoding
+**Requirement** : Optional.<br/>
+**Description** : Set the encoding used during Java file generation. By default the plugin uses UTF-8.<br/>
+**Parameter name** : outputEncoding.<br/>
+
+
 ## The context directory
 You can generate different tests classes for differents SUT (System Under Test) we simply called site to test. Each configuration will be stored in an isolated directory created under root directory.<br/>
 
