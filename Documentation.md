@@ -6,7 +6,9 @@ The generated Java source file could then executed by the surefire or failsafe p
 
 ## Plugin goals
 The plugin provides 2 goals :
-** transform ** : Convert the html scenario to Selenium JUnit4 Test classes. 
+
+** transform ** : Convert the html scenario to Selenium JUnit4 Test classes.
+ 
 ** html2wd ** : Convert the html scenario to WebDriver JUnit4 Test classes.
 
 
