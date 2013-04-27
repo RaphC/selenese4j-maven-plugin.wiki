@@ -113,7 +113,8 @@ In order to process generation with external velocity template you have to :<br 
 1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'file:' prefix (e.g : file:${basedir}/P:/TMP/selenium4j/your-templates)<br />
 2. Locates The customized templates under this directory and name them :<br />
 * junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation<br />
-* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation<br />
+* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation with 'Selenium' manner<br />
+* junit-webdriver-test-class.vm for `XXXXTestCase.java` file generation with 'WebDriver' manner<br /> 
 
 If the `overrideTemplatesDirectoryPath` is defined but no templates with the previous name are found, the default templates will be used.
 
@@ -122,7 +123,8 @@ It is also possible to use a velocity template stored in a jar/zip file. This ja
 1. Define the `overrideTemplatesDirectoryPath` attribute which has to be started by 'class:' prefix (e.g : class:/com/github/resources/templates)<br />
 2. Add the jar/zip file to the classpath. The customized templates have to be named :<br />
 * junit-ordered-test-suite.vm for `OrderTestSuite.java` file generation<br />
-* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation<br />
+* junit-selenium-test-class.vm for `XXXXTestCase.java` file generation with 'Selenium' manner<br />
+* junit-webdriver-test-class.vm for `XXXXTestCase.java` file generation with 'WebDriver' manner<br /> 
 
 ## Scenario variabilisation
 ### The substitute keys
