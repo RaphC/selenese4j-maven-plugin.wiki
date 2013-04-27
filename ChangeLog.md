@@ -1,5 +1,6 @@
 ## Release 1.9 (April 26, 2013)
 * [SLN4J#18] Added A new Mojo which transform HTML to WebDriver JUnit Test Case.
+* [SLN4J#21] Upgraded selenium-java version to 2.31.0
 * [SLN4J#25] Fixed plugin build failure with maven 2.2.1.
 * [SLN4J#28] Added a new parameter outputEncoding to specify the generated source encoding.
 
