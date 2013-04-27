@@ -1,3 +1,7 @@
+## Release 1.9 (April 26, 2013)
+* [SLN4J#16] Added A new Mojo which transform HTML to WebDriver JUnit Test Case.
+* [SLN4J#16] Added a new parameter outputEncoding to specify the generated source encoding.
+
 ## Release 1.8 (February 28, 2013)
 * [SLN4J#16] Supports multiples suite file into the same directory. The suite file can be identified by a regex value set from the maven task configuration.
 
