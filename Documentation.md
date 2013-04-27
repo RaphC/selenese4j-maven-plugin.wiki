@@ -87,6 +87,9 @@ The customization of generation is defined in the `selenese4j.properties` file
 		template.global.seleniumServerHost=localhost
 		template.global.seleniumServerPort=4400
 		template.global.browserDrivers=*firefox
+		# wdBrowerDriver is used by the WebDriver velocity template to define what kind of Driver
+		# to use. For instance FirefoxDriver
+		template.global.wdBrowserDriver=Firefox
 
 		# keys defined in the velocity templates which have a global scope (applied to all generation).
 		# Syntax : ${template.global.xxxxxxx}
