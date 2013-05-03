@@ -1,3 +1,6 @@
+## Release 2.0 (May 02, 2013)
+
+
 ## Release 1.9 (April 26, 2013)
 * [SLN4J#18] Added A new Mojo which transform HTML to WebDriver JUnit Test Case.
 * [SLN4J#21] Upgraded selenium-java version to 2.31.0
