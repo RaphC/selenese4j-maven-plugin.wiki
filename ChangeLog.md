@@ -1,5 +1,7 @@
 ## Release 2.0 (May 02, 2013)
-
+* [SLN4J#27] Only one template can be overriden. The default one will be used if it's not found into the template directory
+* [SLN4J#17] Added javadoc
+* Added doubleClick selenium and webDriver supports
 
 ## Release 1.9 (April 26, 2013)
 * [SLN4J#18] Added A new Mojo which transform HTML to WebDriver JUnit Test Case.
