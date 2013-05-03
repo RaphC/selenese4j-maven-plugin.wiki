@@ -1,5 +1,6 @@
 ## Release 2.0 (May 02, 2013)
 * [SLN4J#27] Only one template can be overriden. The default one will be used if it's not found into the template directory
+* [SLN4J#26] Specified locale into the function tests cases
 * [SLN4J#17] Added javadoc
 * Added doubleClick selenium and webDriver supports
 
