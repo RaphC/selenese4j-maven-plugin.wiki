@@ -1,1 +1,3 @@
 Coming soon....
+
+No need to start selenium server
