@@ -5,6 +5,6 @@ It supports internationalisation (i18n) and tokenization of all parts of a selen
 
 [Tutorial](wiki/Tutorial)<br/>
 [Documentation](wiki/Documentation)<br/>
-[How to automate your selenium tests with the customized html scenario](wiki/Writing Automate Selenium Testing Integrations)<br/>
-
+[How to automate your selenium RC tests with the customized html scenario](wiki/Writing Automate Selenium Testing Integrations)<br/>
+[How to automate your selenium WebDriver tests with the customized html scenario](wiki/Writing Automate WebDriver Testing Integrations)<br/>
 Have fun.
