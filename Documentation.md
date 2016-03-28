@@ -288,7 +288,7 @@ You can add your own pre-defined functions if you have some particular requireme
 			<plugin>
 				<groupId>com.github.raphc</groupId>
 				<artifactId>selenese4j-maven-plugin</artifactId>  
-				<version>1.3-SNAPSHOT</version>
+				<version>2.2</version>
 				<configuration>
 					<selenese4jConfigurationDirectory>${basedir}/src/it/resources/selenium4j/</selenese4jConfigurationDirectory>
 					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
