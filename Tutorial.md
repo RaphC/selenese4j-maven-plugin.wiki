@@ -158,7 +158,7 @@ This section describes how to set up selenese4j-maven-plugin.
     	</body>
     	</html>
 
-8. Execute the plugin with the following command :  mvn clean test-compile. If configuration and scenario files are valid, the plugin will generate a`MySeleniumTestCase.java` file and a`OrdererTestSuite.java` file under `testSourceGenerationDirectoryPath` directory  <br/>
+8. Execute the plugin with the following command :  mvn clean test-compile. If configuration and scenario files are valid, the plugin will generate a`MySeleniumTestCase.java` file and a`OrdererTestSuite.java` file under `testSourceGenerationDirectoryPath` (by default generated-it-java under the project base directory) directory  <br/>
 The generated Java test classe `MySeleniumTestCase.java` looks like : 
     
 	    	
