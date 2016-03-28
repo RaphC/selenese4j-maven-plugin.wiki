@@ -30,4 +30,3 @@ In order to set a end to end testing integration sequence, you can build the fol
 
 
 
-No need to start selenium server
