@@ -154,7 +154,6 @@ This section describes how to set up selenese4j-maven-plugin.
     	<table id="suiteTable" cellpadding="1" cellspacing="1" border="1" class="selenium"><tbody>
     	<tr><td><b>Test Suite</b></td></tr>
     	<tr><td><a href="./myhtml-selenium-scenario.html">MySeleniumTestCase</a></td></tr>
-    	<tr><td><a href="./other-selenium-scenario.html">OtherSeleniumTestCase</a></td></tr>
     	</tbody></table>
     	</body>
     	</html>
