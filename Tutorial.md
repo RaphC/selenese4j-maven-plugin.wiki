@@ -13,10 +13,11 @@ This section describes how to set up selenese4j-maven-plugin.
                                 <version>2.2.</version>
                                 <executions>
                                   <execution>
+                                    <id>generate-selenium-test-sources</id>
                                     <goals>
                                       <goal>transform</goal>
                                     </goals>
-                                    <phase>generate-sources</phase>
+                                    <phase>generate-test-sources</phase>
                                   </execution>
                                 </executions>
 				<configuration>
