@@ -10,7 +10,15 @@ This section describes how to set up selenese4j-maven-plugin.
 			<plugin>
 				<groupId>com.github.raphc</groupId>
 				<artifactId>selenese4j-maven-plugin</artifactId>
-				<version>2.2</version>
+                                <version>2.2.</version>
+                                <executions>
+                                  <execution>
+                                    <goals>
+                                      <goal>transform</goal>
+                                    </goals>
+                                    <phase>generate-sources</phase>
+                                  </execution>
+                                </executions>
 				<configuration>
 				<selenese4jConfigurationDirectory>${basedir}/src/main/resources/selenium/config</selenese4jConfigurationDirectory>
 				<scenariiRootDirectory>${basedir}/src/main/resources/selenium/html/scenarii</scenariiRootDirectory>
