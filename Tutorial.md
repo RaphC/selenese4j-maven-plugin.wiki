@@ -255,7 +255,7 @@ In order to add the generated java test classes to the project build :
     	<plugin>
 			<groupId>com.github.raphc</groupId>
 			<artifactId>selenese4j-maven-plugin</artifactId>  
-			<version>1.0</version>
+			<version>2.2</version>
 			<configuration>
 					<selenese4jConfigurationDirectory>${basedir}/src/it/resources/selenium4j/</selenese4jConfigurationDirectory>
 					<scenariiRootDirectory>${basedir}/src/it/resources/selenium</scenariiRootDirectory>
@@ -279,7 +279,7 @@ In order to add the generated java test classes to the project build :
     	<plugin>
 		<groupId>org.codehaus.mojo</groupId>
 		<artifactId>build-helper-maven-plugin</artifactId>
-		<version>1.7</version>
+		<version>1.9.1</version>
 		<executions>
 		        <execution>
 		            <phase>generate-test-sources</phase>
